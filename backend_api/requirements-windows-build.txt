@@ -1,0 +1,10 @@
+# Dedicated Windows/Python 3.10 dependency closure for the Tauri sidecar.
+# The old PyQt release lock remains untouched; legacy UI packages are excluded
+# from this new runtime before packaging rather than removed afterward.
+-r requirements-tauri-backend-win-py310.txt
+
+# New local API and formal-document dependencies.
+fastapi==0.116.1
+starlette==0.47.2
+uvicorn==0.35.0
+python-docx==1.2.0

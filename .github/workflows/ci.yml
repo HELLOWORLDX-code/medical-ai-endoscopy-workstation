@@ -1,0 +1,37 @@
+name: Source checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  source-and-backend:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python tools/test_publication_guard.py
+      - run: python tools/check_public_export.py --history
+      - run: python -m pip install -r backend_api/requirements.txt numpy==1.26.4 pydantic==2.13.4 httpx==0.28.1
+      - run: python workstation-desktop/scripts/run_clinical_unittest.py backend_api.tests.test_task_cancellation_contract backend_api.tests.test_media_grant_contract backend_api.tests.test_video_contract
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: workstation-desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: workstation-desktop/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npm run contracts:case-workflow
+      - run: npm run contracts:input-focus
+      - run: npm run contracts:case-state

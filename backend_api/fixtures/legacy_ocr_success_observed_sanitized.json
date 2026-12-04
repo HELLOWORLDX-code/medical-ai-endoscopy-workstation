@@ -1,0 +1,44 @@
+{
+  "fixture_note": "Sanitized field shape copied from an observed successful legacy OCR result. All report text, source paths, patient information, and clinical content have been replaced. This fixture freezes the adapter boundary only; it does not define clinical guidance.",
+  "schema_version": "1.0",
+  "raw_text": "[已脱敏 OCR 原文]",
+  "fields": {
+    "姓名": "",
+    "年龄": "",
+    "检查项目": "[已脱敏检查项目]",
+    "检查所见": "[已脱敏检查所见]",
+    "诊断意见": "[已脱敏诊断意见]",
+    "病理结果": "",
+    "HP结果": "",
+    "原始建议": "[已脱敏原始建议]"
+  },
+  "disease_scene": "[已脱敏场景标识]",
+  "risk_level": "建议重点复核",
+  "extracted_terms": {
+    "ulcer": ["[已脱敏词条]"],
+    "erosion": ["[已脱敏词条]"],
+    "barrett": ["[已脱敏词条]"]
+  },
+  "negated_terms": {},
+  "case_evidence": {
+    "locations": [],
+    "sizes": [],
+    "grades": [],
+    "actions": [],
+    "counts": []
+  },
+  "report_suggestion": [
+    "[已脱敏结构化复核建议]",
+    "AI结果仅供医生复核参考，不作为独立诊断结论。"
+  ],
+  "disclaimer": "AI结果仅供医生复核参考，不作为独立诊断结论。",
+  "source": "C:\\sanitized\\report-image.jpg",
+  "ocr_success": true,
+  "manual_corrected": false,
+  "ocr_confidence_available": false,
+  "error": "",
+  "error_code": "",
+  "error_stage": "",
+  "error_details": {},
+  "json_path": "C:\\sanitized\\result.json"
+}

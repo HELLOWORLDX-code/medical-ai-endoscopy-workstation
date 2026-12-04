@@ -1,0 +1,111 @@
+{
+  "version": "2026-07-04",
+  "description": "脱敏合成内镜报告规则验收样例，用于防止不同报告输出同质化建议。",
+  "cases": [
+    {
+      "id": "normal_clear",
+      "title": "未见明显异常",
+      "text": "姓名：测试A 年龄：42岁\n检查项目：电子胃镜\n检查所见：食管、胃体、胃窦及十二指肠球部黏膜未见明显异常，未见活动性出血。\n诊断意见：未见明显异常。\n建议：如无不适，常规随访。",
+      "expected_scene": "normal_or_mild",
+      "expected_risk": "常规复核"
+    },
+    {
+      "id": "chronic_gastritis_hp",
+      "title": "慢性胃炎合并HP阳性",
+      "text": "姓名：测试B 年龄：51岁\n检查项目：电子胃镜\n检查所见：胃窦黏膜充血水肿，散在红斑，未见溃疡及占位。\n诊断意见：慢性浅表性胃炎，HP阳性。\n建议：消化科门诊复核，讨论幽门螺杆菌根除方案。",
+      "expected_scene": "chronic_gastritis_pathology",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "erosive_gastritis_no_bleeding",
+      "title": "糜烂性胃炎且否定活动性出血",
+      "text": "检查所见：胃窦散在糜烂，局部黏膜充血，未见活动性出血，未见肿瘤样改变。\n诊断意见：糜烂性胃炎。\n建议：门诊复核，结合幽门螺杆菌检测。",
+      "expected_scene": "erosive_gastritis",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "gastric_ulcer_a1",
+      "title": "胃角溃疡A1期",
+      "text": "检查所见：胃角小弯侧可见约0.8cm溃疡A1期，底覆白苔，周边充血水肿，未见活动性出血。\n诊断意见：胃角溃疡A1期。\n建议：规范抑酸治疗，必要时复查胃镜。",
+      "expected_scene": "gastric_duodenal_ulcer",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "active_bleeding_ulcer",
+      "title": "溃疡伴活动性出血",
+      "text": "检查所见：十二指肠球部溃疡，局部可见渗血及血痂，考虑活动性出血风险。\n诊断意见：十二指肠球部溃疡伴出血。\n建议：尽快消化科复核，必要时急诊内镜处理。",
+      "expected_scene": "active_bleeding_ulcer",
+      "expected_risk": "高风险"
+    },
+    {
+      "id": "polyp_resected",
+      "title": "多发胃息肉已钳除",
+      "text": "检查所见：胃体及胃底见多发小息肉，最大约0.4cm，已钳除，切除送检。\n诊断意见：多发胃息肉已钳除。\n建议：等待病理结果，按病理决定复查间隔。",
+      "expected_scene": "polyp_resected",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "polyp_unresected",
+      "title": "胃窦隆起病变待处理",
+      "text": "检查所见：胃窦前壁可见约1.0cm广基隆起性病变，表面略充血，本次未切除。\n诊断意见：胃窦息肉样隆起，建议进一步评估。\n建议：消化内镜专科复核，必要时活检或内镜下切除。",
+      "expected_scene": "polyp_unresected",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "biopsy_pending",
+      "title": "活检病理待回报",
+      "text": "检查所见：胃窦黏膜局灶隆起伴表面糜烂，已取活检送病理。\n诊断意见：胃窦黏膜隆起，病理待回报。\n建议：等待病理结果后决定后续处理。",
+      "expected_scene": "biopsy_pending",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "precancerous_low_grade",
+      "title": "低级别上皮内瘤变",
+      "text": "病理提示：胃窦黏膜慢性炎伴低级别上皮内瘤变。\n诊断意见：癌前病理改变，建议消化内镜专科复核。\n建议：结合原始切片及内镜图像评估是否需要放大内镜或内镜处理。",
+      "expected_scene": "precancerous_pathology",
+      "expected_risk": "中高风险"
+    },
+    {
+      "id": "tumor_suspected",
+      "title": "食管占位考虑恶性可能",
+      "text": "检查所见：食管中段见不规则占位样隆起，表面糜烂，接触易出血，已取活检。\n诊断意见：食管占位，考虑CA可能。\n建议：尽快消化内镜专科及病理复核。",
+      "expected_scene": "tumor_suspected",
+      "expected_risk": "高风险"
+    },
+    {
+      "id": "barrett_followup",
+      "title": "Barrett食管",
+      "text": "检查所见：齿状线上方可见舌状柱状上皮样改变，取活检。\n诊断意见：Barrett食管可能，食管柱状上皮化生待病理确认。\n建议：结合病理制定随访计划。",
+      "expected_scene": "barrett",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "mild_reflux_la_a",
+      "title": "轻度反流性食管炎LA-A",
+      "text": "检查所见：食管下段黏膜轻度充血，见短条状糜烂。\n诊断意见：反流性食管炎LA-A，慢性胃炎。\n建议：门诊随访，讨论抑酸治疗和生活方式调整。",
+      "expected_scene": "reflux_esophagitis_mild",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "severe_reflux_la_d",
+      "title": "重度反流性食管炎LA-D",
+      "text": "检查所见：食管下段多发融合性糜烂，范围较广。\n诊断意见：反流性食管炎LA-D，重度食管炎。\n建议：规范治疗并按医嘱复查。",
+      "expected_scene": "reflux_esophagitis_severe",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "varices_red_sign",
+      "title": "食管静脉曲张伴红色征",
+      "text": "检查所见：食管下段见曲张静脉，局部红色征阳性，胃底亦见曲张静脉。\n诊断意见：食管胃底静脉曲张。\n建议：结合肝病史及凝血功能评估出血风险。",
+      "expected_scene": "varices",
+      "expected_risk": "高风险"
+    },
+    {
+      "id": "atrophy_metaplasia",
+      "title": "萎缩性胃炎伴肠化",
+      "text": "病理提示：胃窦黏膜慢性炎，腺体萎缩伴肠上皮化生，未见异型增生。\n诊断意见：萎缩性胃炎伴肠化。\n建议：结合HP结果和家族史制定复查计划。",
+      "expected_scene": "atrophy_metaplasia",
+      "expected_risk": "中风险"
+    }
+  ]
+}

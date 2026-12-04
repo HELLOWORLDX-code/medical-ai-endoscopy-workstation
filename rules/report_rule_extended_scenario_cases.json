@@ -1,0 +1,308 @@
+{
+  "version": "2026-07-19",
+  "description": "桌面规则引擎的尺寸边界、病理、出血来源、特殊情况和否定语义回归矩阵。所有样例均为脱敏合成文本。",
+  "engine": "desktop_core_rule_engine",
+  "cases": [
+    {
+      "id": "boundary_single_4mm_unresected",
+      "title": "4mm单发息肉未切除仍为低风险复核",
+      "group": "polyp_boundary_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦见单发息肉，直径约4mm，未切除。",
+      "expected_scene": "polyp_unresected",
+      "expected_risk": "低风险",
+      "expected": [
+        {"path": "clinical_facts.*.max_size_mm", "equals": 4.0},
+        {"path": "risk_profile.status", "equals": "followup_or_treatment_review"},
+        {"path": "advice_sections.procedure", "contains": "随访或后续内镜处理"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "高风险"}]
+    },
+    {
+      "id": "boundary_single_5mm_unresected",
+      "title": "5mm边界息肉不按小于5mm降级",
+      "group": "polyp_boundary_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦见单发息肉，直径约5mm，未切除。",
+      "expected_scene": "polyp_unresected",
+      "expected_risk": "中风险",
+      "expected": [
+        {"path": "clinical_facts.*.max_size_mm", "equals": 5.0},
+        {"path": "risk_profile.status", "equals": "specialist_treatment_review"},
+        {"path": "advice_sections.procedure", "contains": "活检或切除方案"}
+      ],
+      "forbidden": [{"path": "advice_sections.procedure", "contains": "观察即可"}]
+    },
+    {
+      "id": "boundary_single_10mm_unresected",
+      "title": "10mm息肉保留尺寸证据",
+      "group": "polyp_boundary_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃体见单发息肉，直径约10mm，未切除。",
+      "expected_scene": "polyp_unresected",
+      "expected_risk": "中风险",
+      "expected": [
+        {"path": "clinical_facts.*.max_size_mm", "equals": 10.0},
+        {"path": "advice_sections.suggestions", "contains": "达到或超过 10 mm"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "低风险"}]
+    },
+    {
+      "id": "boundary_chinese_two_polyps",
+      "title": "中文数量二枚息肉识别为多个",
+      "group": "polyp_boundary_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃体见二枚息肉，最大直径约4mm，未切除。",
+      "expected_scene": "polyp_unresected",
+      "expected_risk": "中风险",
+      "expected": [
+        {"path": "clinical_facts.*.count_value", "equals": 2},
+        {"path": "risk_profile.status", "equals": "specialist_treatment_review"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "低风险"}]
+    },
+    {
+      "id": "boundary_chinese_ten_resected_pending",
+      "title": "十枚已切除待病理",
+      "group": "polyp_boundary_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：结肠见十枚息肉，最大直径约6mm，已切除并送病理。",
+      "expected_scene": "polyp_resected",
+      "expected_risk": "中高风险",
+      "expected": [
+        {"path": "clinical_facts.*.count_value", "equals": 10},
+        {"path": "clinical_facts.*.pathology_status", "equals": "pending"},
+        {"path": "risk_profile.status", "equals": "pathology_pending_after_resection"}
+      ],
+      "forbidden": [{"path": "scene.id", "equals": "polyp_unresected"}]
+    },
+    {
+      "id": "procedure_biopsy_pending_without_resection",
+      "title": "已活检待病理不等同已切除",
+      "group": "pathology_procedure_matrix",
+      "min_unique_signatures": 4,
+      "text": "检查所见：胃窦见6mm息肉，已取活检送病理。",
+      "expected_scene": "biopsy_pending",
+      "expected_risk": "中风险",
+      "expected": [
+        {"path": "clinical_facts.*.disposition", "equals": "活检"},
+        {"path": "clinical_facts.*.pathology_status", "equals": "pending"},
+        {"path": "advice_sections.followup", "contains": "追踪病理结果"}
+      ],
+      "forbidden": [{"path": "scene.id", "equals": "polyp_resected"}]
+    },
+    {
+      "id": "pathology_benign_hyperplastic_polyp",
+      "title": "增生性息肉病理良性",
+      "group": "pathology_procedure_matrix",
+      "min_unique_signatures": 4,
+      "text": "病理结果：结肠息肉为增生性息肉，未见异型增生。",
+      "expected_scene": "polyp_pathology_benign",
+      "expected_risk": "低风险",
+      "expected": [
+        {"path": "clinical_facts.*.pathology_status", "equals": "benign"},
+        {"path": "risk_profile.status", "equals": "pathology_confirmed_benign"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "高风险"}]
+    },
+    {
+      "id": "pathology_indeterminate_negative_malignancy",
+      "title": "未见恶性细胞不是确诊良性",
+      "group": "pathology_procedure_matrix",
+      "min_unique_signatures": 4,
+      "text": "病理结果：胃窦活检慢性炎症，未见恶性细胞。诊断意见：胃窦隆起待复核。",
+      "expected_scene": "pathology_indeterminate",
+      "expected_risk": "建议复核",
+      "expected": [
+        {"path": "risk_profile.status", "equals": "pathology_not_definitive"},
+        {"path": "advice_sections.attention", "contains": "不能据此等同于已证实良性"}
+      ],
+      "forbidden": [{"path": "scene.id", "equals": "polyp_pathology_benign"}]
+    },
+    {
+      "id": "pathology_adenocarcinoma_high_priority",
+      "title": "腺癌病理进入高风险专科复核",
+      "group": "pathology_procedure_matrix",
+      "min_unique_signatures": 4,
+      "text": "病理结果：胃窦活检提示腺癌。",
+      "expected_scene": "malignant_pathology",
+      "expected_risk": "高风险",
+      "expected": [
+        {"path": "risk_profile.status", "equals": "pathology_confirmed_malignant"},
+        {"path": "advice_sections.procedure", "contains": "联合评估"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "低风险"}]
+    },
+    {
+      "id": "ulcer_clean_base_no_active_bleeding",
+      "title": "溃疡基底洁净且无活动性出血",
+      "group": "bleeding_source_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：十二指肠球部见溃疡，基底洁净，无活动性出血。",
+      "expected_scene": "ulcer_review",
+      "expected_risk": "中高风险",
+      "expected": [{"path": "risk_profile.status", "equals": "ulcer_specialist_review"}],
+      "forbidden": [{"path": "scene.id", "equals": "active_bleeding_ulcer"}]
+    },
+    {
+      "id": "ulcer_blood_clot_without_active_oozing",
+      "title": "血痂但无活动性渗血不进入急诊分支",
+      "group": "bleeding_source_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃角溃疡表面附血痂，无活动性渗血。",
+      "expected_scene": "ulcer_review",
+      "expected_risk": "中高风险",
+      "expected": [{"path": "risk_profile.status", "equals": "ulcer_specialist_review"}],
+      "forbidden": [{"path": "scene.id", "one_of": ["active_bleeding_ulcer", "active_bleeding_review"]}]
+    },
+    {
+      "id": "varices_without_active_bleeding",
+      "title": "静脉曲张未见活动性出血",
+      "group": "bleeding_source_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：食管静脉曲张，未见活动性出血。",
+      "expected_scene": "varices_review",
+      "expected_risk": "中高风险",
+      "expected": [{"path": "risk_profile.status", "equals": "varices_specialist_review"}],
+      "forbidden": [{"path": "risk_level", "equals": "高风险"}]
+    },
+    {
+      "id": "varices_active_bleeding_has_own_scene",
+      "title": "静脉曲张活动性出血不标作溃疡",
+      "group": "bleeding_source_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：食管静脉曲张破裂伴活动性出血。",
+      "expected_scene": "active_variceal_bleeding",
+      "expected_risk": "高风险",
+      "expected": [
+        {"path": "risk_profile.status", "equals": "urgent_variceal_bleeding_review"},
+        {"path": "advice_sections.procedure", "contains": "静脉曲张相关活动性出血"}
+      ],
+      "forbidden": [{"path": "scene.id", "equals": "active_bleeding_ulcer"}]
+    },
+    {
+      "id": "active_bleeding_without_declared_source",
+      "title": "未声明来源的活动性渗血使用通用出血场景",
+      "group": "bleeding_source_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃体见活动性渗血，建议及时复核。",
+      "expected_scene": "active_bleeding_review",
+      "expected_risk": "高风险",
+      "expected": [{"path": "risk_profile.status", "equals": "urgent_bleeding_review"}],
+      "forbidden": [{"path": "scene.id", "one_of": ["active_bleeding_ulcer", "active_variceal_bleeding"]}]
+    },
+    {
+      "id": "barrett_biopsy_pending_preserves_context",
+      "title": "Barrett取活检待病理仍保留食管复核路径",
+      "group": "special_condition_matrix_extended",
+      "min_unique_signatures": 5,
+      "text": "诊断意见：Barrett食管，已取活检，病理待回报。",
+      "expected_scene": "esophageal_reflux_or_barrett",
+      "expected_risk": "中风险",
+      "expected": [
+        {"path": "clinical_facts.*.pathology_status", "equals": "pending"},
+        {"path": "advice_sections.followup", "contains": "病理结果"}
+      ],
+      "forbidden": [{"path": "risk_level", "equals": "高风险"}]
+    },
+    {
+      "id": "reflux_la_a_grade_extracted",
+      "title": "LA-A级反流性食管炎保留分级",
+      "group": "special_condition_matrix_extended",
+      "min_unique_signatures": 5,
+      "text": "诊断意见：反流性食管炎LA-A级。",
+      "expected_scene": "esophageal_reflux_or_barrett",
+      "expected_risk": "中风险",
+      "expected": [{"path": "case_evidence.grades", "contains": "LA-A级"}],
+      "forbidden": [{"path": "scene.id", "equals": "normal_or_mild"}]
+    },
+    {
+      "id": "reflux_la_d_grade_extracted",
+      "title": "LA-D级反流性食管炎不丢失分级",
+      "group": "special_condition_matrix_extended",
+      "min_unique_signatures": 5,
+      "text": "诊断意见：反流性食管炎LA-D级。",
+      "expected_scene": "esophageal_reflux_or_barrett",
+      "expected_risk": "中风险",
+      "expected": [{"path": "case_evidence.grades", "contains": "LA-D级"}],
+      "forbidden": [{"path": "scene.id", "equals": "normal_or_mild"}]
+    },
+    {
+      "id": "hp_positive_has_specific_path",
+      "title": "幽门螺杆菌阳性进入结果复核",
+      "group": "special_condition_matrix_extended",
+      "min_unique_signatures": 5,
+      "text": "检查结果：幽门螺杆菌阳性。",
+      "expected_scene": "hp_positive_review",
+      "expected_risk": "中风险",
+      "expected": [{"path": "risk_profile.status", "equals": "hp_result_review"}],
+      "forbidden": [{"path": "scene.id", "equals": "normal_or_mild"}]
+    },
+    {
+      "id": "hp_negative_does_not_become_positive",
+      "title": "幽门螺杆菌阴性不误报阳性",
+      "group": "special_condition_matrix_extended",
+      "min_unique_signatures": 5,
+      "text": "检查结果：幽门螺杆菌阴性。",
+      "expected_scene": "normal_or_mild",
+      "expected_risk": "常规复核",
+      "expected": [{"path": "risk_profile.status", "equals": "routine_report_review"}],
+      "forbidden": [{"path": "scene.id", "equals": "hp_positive_review"}]
+    },
+    {
+      "id": "quality_residue_limits_observation",
+      "title": "食物残渣泡沫导致观察受限",
+      "group": "quality_and_uncertainty_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃内大量食物残渣及泡沫，部分胃壁观察受限。",
+      "expected_scene": "quality_limited",
+      "expected_risk": "建议复核",
+      "expected": [{"path": "advice_sections.followup", "contains": "不等同于未见病变"}],
+      "forbidden": [{"path": "scene.id", "equals": "normal_or_mild"}]
+    },
+    {
+      "id": "mucosal_congestion_not_erosion",
+      "title": "轻度充血水肿不升格为糜烂",
+      "group": "quality_and_uncertainty_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦黏膜轻度充血水肿、散在红斑。",
+      "expected_scene": "mucosal_inflammation",
+      "expected_risk": "低风险",
+      "expected": [{"path": "risk_profile.status", "equals": "mucosal_inflammation_review"}],
+      "forbidden": [{"path": "scene.id", "equals": "erosive_gastritis"}]
+    },
+    {
+      "id": "erosion_no_active_bleeding",
+      "title": "糜烂无活动性出血不升格高风险",
+      "group": "quality_and_uncertainty_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦散在糜烂，无活动性出血。",
+      "expected_scene": "erosive_gastritis",
+      "expected_risk": "低风险",
+      "expected": [{"path": "risk_profile.status", "equals": "non_bleeding_inflammation_review"}],
+      "forbidden": [{"path": "risk_level", "equals": "高风险"}]
+    },
+    {
+      "id": "uncertain_polyp_not_confirmed",
+      "title": "疑似息肉保持不确定状态",
+      "group": "quality_and_uncertainty_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦疑似5mm息肉，建议复核。",
+      "expected_scene": "polyp_uncertain",
+      "expected_risk": "建议复核",
+      "expected": [{"path": "clinical_facts.*.polarity", "equals": "uncertain"}],
+      "forbidden": [{"path": "scene.id", "equals": "polyp_unresected"}]
+    },
+    {
+      "id": "negative_tumor_not_high_risk",
+      "title": "未见占位性病变不误入肿瘤高风险",
+      "group": "quality_and_uncertainty_matrix",
+      "min_unique_signatures": 5,
+      "text": "检查所见：胃窦未见占位性病变。",
+      "expected_scene": "normal_or_mild",
+      "expected_risk": "常规复核",
+      "expected": [{"path": "clinical_facts.*.polarity", "equals": "negative"}],
+      "forbidden": [{"path": "scene.id", "equals": "tumor_suspected"}]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fixture_note": "Historical, sanitized V24 result observed in the preserved project. It freezes field shape only; it does not define confidence thresholds or clinical performance.",
+  "schema_version": "1.0",
+  "image": "C:\\sanitized\\source.jpg",
+  "status": "HIGH_PRIORITY_POLYP",
+  "presentation_status": "HIGH_PRIORITY_POLYP",
+  "status_title": "高优先息肉复核",
+  "risk_level": "高优先复核",
+  "findings": [
+    {
+      "label": "疑似息肉",
+      "class_name": "polyp",
+      "confidence": 0.606282,
+      "risk_level": "高可信复核提示",
+      "confidence_level": "high",
+      "box": [389, 358, 455, 431],
+      "normalized_box": {
+        "x": 0.667019,
+        "y": 0.742529,
+        "w": 0.104408,
+        "h": 0.138158
+      },
+      "evidence_models": ["current_best", "polyp_specialist_v23"],
+      "reason": "主模型和息肉专用模型均提示疑似区域，建议高优先复核。"
+    }
+  ],
+  "advice": [
+    "建议医生优先复核该疑似区域。",
+    "AI结果仅供医生复核参考，不作为独立诊断结论。"
+  ],
+  "annotated_image": "C:\\sanitized\\annotated.jpg",
+  "device": "CPU",
+  "imgsz": 320,
+  "quality": {"is_usable": true, "level": "sufficient"},
+  "error": ""
+}

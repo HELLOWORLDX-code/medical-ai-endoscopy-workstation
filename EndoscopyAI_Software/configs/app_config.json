@@ -1,0 +1,10 @@
+{
+  "app_name": "新疆消化内镜AI工作站",
+  "version": "1.0.0",
+  "organization": "新疆消化内镜AI工作站",
+  "default_imgsz": 768,
+  "default_use_gpu": true,
+  "auto_open_batch_output": true,
+  "disclaimer": "AI结果仅供医生复核参考，不作为独立诊断结论。",
+  "internal_validation_notice": "当前结果为内部验证，不代表临床注册验证。"
+}

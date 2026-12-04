@@ -1,0 +1,22 @@
+{
+  "runtime": "V24 三模型融合推理流程",
+  "models": {
+    "current_best": {
+      "file": "models/endoscopy_multiclass_current_best.pt",
+      "role": "主检测模型"
+    },
+    "polyp_specialist_v23": {
+      "file": "models/endoscopy_polyp_specialist_v23.pt",
+      "role": "息肉专用复核模型"
+    },
+    "v15_residue_specialist": {
+      "file": "models/endoscopy_multiclass_v15_recovered_candidate.pt",
+      "role": "残渣/遮挡复核模型"
+    }
+  },
+  "supported_findings": [
+    "疑似息肉区域复核",
+    "残渣、泡沫、遮挡提示",
+    "低可信干扰过滤"
+  ]
+}

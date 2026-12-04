@@ -1,0 +1,22 @@
+{
+  "fixture_note": "Historical, sanitized OCR failure shape observed in the preserved project. The adapter must surface the error instead of converting it into a diagnosis.",
+  "schema_version": "1.0",
+  "raw_text": "",
+  "fields": {
+    "检查项目": "",
+    "检查所见": "",
+    "诊断意见": "",
+    "病理结果": "",
+    "HP结果": "",
+    "原始建议": ""
+  },
+  "risk_level": "资料不足",
+  "extracted_terms": {},
+  "report_suggestion": [
+    "尚未从文字中提取到稳定疾病场景，请人工校正 OCR 原文后重新分析。",
+    "AI结果仅供医生复核参考，不作为独立诊断结论。"
+  ],
+  "ocr_success": false,
+  "error": "Sanitized OCR runtime failure",
+  "error_code": "OCR_RUNTIME_ERROR"
+}

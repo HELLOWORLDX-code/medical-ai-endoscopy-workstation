@@ -1,0 +1,1999 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "file": "00111C717118AACD_best.pt",
+      "bytes": 5456505,
+      "sha256": "8e21e90d71af29352e471bb03b4a5c0b9912ed414b0eaf568db2e92199466939",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a87d468fe404758d8d989e23daa8175f85e6626b2b0e10a1bf881b528ad8083e"
+    },
+    {
+      "file": "019D25CC62F53A32_best.pt",
+      "bytes": 40473196,
+      "sha256": "a555622ce1067da2c374e620514e022df5cca935393c8bebd123ae2423f3fe6f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1ec8acd1bcc7473f78cc48d666cfd26f9bd63e02ac0bbcfadb90ac83c583515f"
+    },
+    {
+      "file": "0257FB526A10394B_best.pt",
+      "bytes": 5461387,
+      "sha256": "4c0ec2f06a53aa57def82baa0fc3ca808f844ed4522ff1ab9205314e89e61017",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6439092d49387cd8233a5eaa8621a6c460454778973b39d966d1464dcca3769f"
+    },
+    {
+      "file": "04AEAD16A70B216E_last.pt",
+      "bytes": 5462697,
+      "sha256": "6554cc5c31140d593c2b18c0212b51926c590d0a63025d017c5c1bedae61aa89",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "3d746dd49a1e9a2a842e62c62be8319d58e14f17b2dd0e7005e4f55cade503df"
+    },
+    {
+      "file": "0767D47156E9BE4D_best.pt",
+      "bytes": 40511232,
+      "sha256": "75be167438caac92d37aacf21fcf1e39dc067c35aacfb40187a8f4f3cf457ffd",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a8d6270e8339e9668ccef700c2a2ae0170b1e8c6f6e23d6781dc98a0ba117a26"
+    },
+    {
+      "file": "07A30AA07BE2BA9F_epoch10.pt",
+      "bytes": 161013300,
+      "sha256": "0cfac7e73432e045de1f1678fcd1e3c353243262115e6aa2207a86f47b192012",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4f97fce8ae85029a187e75bb66e063d37afa71cb2f4fe01a0d0ace32a484726f"
+    },
+    {
+      "file": "0859B00BB068E1A0_epoch10.pt",
+      "bytes": 21208016,
+      "sha256": "8c9cebf475dc28f899759920a392b1b74036a94df57e98789503b5a907b8700d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6169d39c225af1d6dde90657ce5bd0ec0cdd4e115da0c116b6d417475442c360"
+    },
+    {
+      "file": "085C257AD0371752_best.pt",
+      "bytes": 5502784,
+      "sha256": "77047fed94686bfcf7fb0d8db1c6a18f39ebbab59e1ae65baf99cc3f224af5cb",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "824b88f70ab1c2fb2be9ba432eb99b9eee20556e693fe5063a22c0323244614e"
+    },
+    {
+      "file": "097F5A1745C72BB8_epoch20.pt",
+      "bytes": 21209158,
+      "sha256": "84491957bbe5e296f2e947103a96444c6d9ea6e3396ed5dcba6b4e346e0ff00a",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "04970efe0a67583511d5221fc9a86ca15fb7333bbacf041cdbbf057b0afc088b"
+    },
+    {
+      "file": "0AE0D92F52863444_epoch60.pt",
+      "bytes": 21187254,
+      "sha256": "7bb5d59f24518aa45b9c61424305cf456ba61adc261a3bda575c07d9d77812f5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c33b37473dd9832a92ad233c41213cca09c3616e29b2f6b9655920afa04015c6"
+    },
+    {
+      "file": "0C2001E46BBF79A1_epoch50.pt",
+      "bytes": 21200025,
+      "sha256": "4b0e5fd776e1532a77a2dace88754b20b4ee9396338b345759d5eff03de14ff5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "bf9fd7a46ae1727cccccd6f191181f0f21c062856f8d52a118c235033d913157"
+    },
+    {
+      "file": "0CDFDA090677DB2F_epoch30.pt",
+      "bytes": 21210576,
+      "sha256": "e4edfe6c1e6642980e73078aea3cc24b2155c40f45d2735b5fd468c95c0b9949",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f58788f7b4a28a7407d3bd90d1a0bef52ea19981d4f626c9d9c66377a055ed79"
+    },
+    {
+      "file": "0D77923A4D8CA20A_epoch0.pt",
+      "bytes": 20699449,
+      "sha256": "a84facd36b6307c05048968f3c65d21352b064666f29e8f48f8659d275a28ffb",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5d3a21d701bf50129e184fb747c4b5329734ca09cb2b869c8d1cb80abcc8eb73"
+    },
+    {
+      "file": "0DF7B5F836CA7657_epoch40.pt",
+      "bytes": 161086699,
+      "sha256": "05881e1e35bd47aad0956f18fabad0ca20a38b9588ebd844acc486c09bb7afb6",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5c1ab124668014a89b36ff72ab35e45c0587b9da6e3c3e78d5cf1c4be8384f15"
+    },
+    {
+      "file": "0E9106B44B12451C_last.pt",
+      "bytes": 44000330,
+      "sha256": "307ac23d61a6ead7a545490ecdcd3b3c2d117cf64719e60d8de6bd77423c1b9f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "81d46cf857da274ad88c6b7d3822abbd7f99cddae85a9b9d11de5d8501b43fbf"
+    },
+    {
+      "file": "0EB685B649CCA8F7_epoch60.pt",
+      "bytes": 161019694,
+      "sha256": "adb563d7eec7c0160435bc4c97d23cf4f3b768bb928c3af47f2fafd0e37eed47",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8c9d53b6fddbe4173c529bb625ea08cccd2741105640eb51b53b2c326ec1cb91"
+    },
+    {
+      "file": "0EBBC80D4A7680D1_yolo11n.pt",
+      "bytes": 5613764,
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "0EF71E0FB7BAD7B0_epoch0.pt",
+      "bytes": 161012303,
+      "sha256": "3c4b981802ffe68ff26c9ae867df476b19620a8c55025963ee1ba3f6146d6533",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b66c4736754ff245c31ef885006c5cb6d35d5f844e12d4d687a70de6b093d500"
+    },
+    {
+      "file": "1027A09B56AFA3FF_best.pt",
+      "bytes": 5462697,
+      "sha256": "39334afbf4929dc071e692f1e0d6599929195c65c6be6a83dc9466317622a5ee",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d731fb24be3a25772423bc2c56bd0b3a859d41052d74e16f879be92121d8a621"
+    },
+    {
+      "file": "13AD00453C735191_epoch50.pt",
+      "bytes": 21185973,
+      "sha256": "b4c9bb221a80c7053c9954df10e4ebfa45e2852c207e5ad0d9ffa442210fb31e",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9f9124d180149c43973fc4f78f642bda47eed9bc7dc5540f1de990dd495391f9"
+    },
+    {
+      "file": "166AF3279D28A0AA_epoch0.pt",
+      "bytes": 14426838,
+      "sha256": "6a9e35e625361741b4bf4a1b7a250c568ebdb81e3c30f8f903242079d10529c1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9137848a3723f91262b239895262fed521fa652cb05480cd8c577dd451b0180a"
+    },
+    {
+      "file": "16B09A85A6994CE5_last.pt",
+      "bytes": 5502784,
+      "sha256": "477733c294d294d7f230fd6e8f43070fdd275d20730c1479ccfb6586076fdd6f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f1f78cf7291f88e09fe8d72b88990faddc7466a4624a7ba39ca8f5f2a09c5f28"
+    },
+    {
+      "file": "173A541DAE1C06F7_epoch20.pt",
+      "bytes": 21196190,
+      "sha256": "2675005f75a90a38b46c9e54b7c7cbd269dabe7f43ed157fac08fdf4d7fcaa82",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a0ecbb0064c251e46aabd3818a106c51e9fbb340295b7f750865df6b44452b67"
+    },
+    {
+      "file": "1743721A4790FF80_best.pt",
+      "bytes": 43993974,
+      "sha256": "8efac7f5364e1f1658464627cca352862420f850e6577279e7c6f516c60b02ad",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "790c05df66d26e5887f25ee67fe7aa4bfb89776cf3d2954df90ffb06d3577ecb"
+    },
+    {
+      "file": "176403D92863A960_epoch10.pt",
+      "bytes": 21207878,
+      "sha256": "280556af0aa62bd175ba2783e613ddeeb3c9b4c112b0e30fb90e5097e4efcb5f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e12aa2960350bba3871350e2d51d5984b90be66851fc6c16ca48dc91cee9b211"
+    },
+    {
+      "file": "1DE60E9E7C72E250_epoch0.pt",
+      "bytes": 161012301,
+      "sha256": "d149297059c319e1c06296b7aa8730f7ad1f8af0d12022753a9fe0d7e9f5d499",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "66a85462836594eef9ed48632644425f0ea77df2e322fa1fc7d3f73824e86614"
+    },
+    {
+      "file": "20E09ADEAB5A84B7_epoch30.pt",
+      "bytes": 21183352,
+      "sha256": "513e1d4a198c05a54be60312f0777d096b3dad79b51b69543cce1271a95a89b8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1dd2456453188484bf51dcd8d89a1456a93e0edcf2627baee53caf545b2a90e8"
+    },
+    {
+      "file": "22C66922D2B21CE6_best.pt",
+      "bytes": 5466090,
+      "sha256": "29c94e0284bc7b24e3212dec383a99ae96298cc36c43564ee0a2fdac41525e6c",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "2449872dc7dd500e2ce44d60e0e4202aef6c590633cb6f3d90c8d29b917d2c8c"
+    },
+    {
+      "file": "22DD180C1E265CDF_last.pt",
+      "bytes": 5466815,
+      "sha256": "67aefa06d15358cb5e0cbc6f7572639a35284b3c8449a34c19631cb849bef95d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "896a85ab4023453deba26cdf2c85ec7dc621bdd93130b905af6c49aadcbaa865"
+    },
+    {
+      "file": "23DE10D40BA8AD0A_epoch100.pt",
+      "bytes": 21219535,
+      "sha256": "3fd203424b3460e0a54d7a31ca57e173249e796ef80c3550786b900bded8c323",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9398dbeb086b34433c14879066a57c02c0d33fafbec507a86294edd386f5de83"
+    },
+    {
+      "file": "24482BD7023519C8_epoch0.pt",
+      "bytes": 161012295,
+      "sha256": "65478bad2c4f9dc66b9605fb1720738aeacba7b6da1ec55d88dc66364b4e6982",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "700fefe5ee94b002b0c3cda2872225c257693205dde66e7aa2e36da952e7cf2d"
+    },
+    {
+      "file": "2460DA90875937C9_inference.pdiparams",
+      "bytes": 16458665,
+      "sha256": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+      "role": "runtime",
+      "restore_targets": [
+        "EndoscopyAI_Software/ocr_models/PP-OCRv5_mobile_rec/inference.pdiparams"
+      ],
+      "license_note": "PaddleOCR weights; retain upstream terms",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "2536BD6B07274A87_last.pt",
+      "bytes": 5501247,
+      "sha256": "8fb1e2880615a4545d019dd4558bfb35a0e8e8d9bba99603e4ad57c36b3dfc9f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "30170f84faaf6ca300e4ea44d96b9ac405cbfc36722837bdeb280626f5d97733"
+    },
+    {
+      "file": "265D97FFD3CE0123_epoch10.pt",
+      "bytes": 14416749,
+      "sha256": "eefc6317fc7feced57db1426628a9e76e288b03a3042d892e1939d00895459df",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e2d9252ade15079f43be86727813e0d22ae1ee54c5098c6c3f7d1dfaf92a46d7"
+    },
+    {
+      "file": "26BD788CF7F6FCA3_epoch40.pt",
+      "bytes": 21198745,
+      "sha256": "a7143b00d231ce661f27aac0448bf4a860ab8954d6b5beddefb9b76a479b8b4c",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6f60ed03be0f76cf23f1a963b4a355bc0236d124144fa763d66b15b9a636cc4b"
+    },
+    {
+      "file": "2846159EEC60A8E0_epoch10.pt",
+      "bytes": 14427827,
+      "sha256": "3ac41149b1e5faa211274d7e071f2ec991dc461cb89764f93176c46890c42a64",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "7cb62e341c6ae4c57e633e30553a35212523080e53a8f841bbd14793f53bf2de"
+    },
+    {
+      "file": "28F6E23167532B19_epoch10.pt",
+      "bytes": 20700439,
+      "sha256": "f6aef5c2c56832eed2de2fe7bdbad78a81bf166b96f303846ffb7120b7a14744",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "291eb4d5c5861b19caafc7b75b230ab3fcf340d38fc5fc04397eda66858db2d9"
+    },
+    {
+      "file": "2A1C8F907F3A55F7_best.pt",
+      "bytes": 21176390,
+      "sha256": "5b8a2ec9830b3954d309fd37ece4e52c25f2d4d7803941d7a59b89253832d009",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e4d4af1e076e8ce74e62ccb84e93ece344644197893df5cd6ca784503d8e8a98"
+    },
+    {
+      "file": "2A3AB4F474CA924A_inference.pdiparams",
+      "bytes": 16458665,
+      "sha256": "2a3ab4f474ca924a848b6dad4f111663d1d70efe4f13fc903fc3c4c655a58f43",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "PaddleOCR weights; retain upstream terms",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "2EF6F345F8F329B9_epoch25.pt",
+      "bytes": 14418669,
+      "sha256": "3078463c473b936959edd2eec70d1d4acc655dcd9d67353f60ad4348374aca80",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1f00819a2765b58fa5ea178753658e5605f14b29d9a7ca3ce7baeefb55d6a788"
+    },
+    {
+      "file": "3218F38EAD648747_epoch5.pt",
+      "bytes": 161012661,
+      "sha256": "c58de2aba87b856ea74a830578b8b918840689754cd5471b7e9b7c9539365ce4",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "233397085ddaa031b1df5c8dd9bdf31374aee9e8ac518775e014891c4c04994c"
+    },
+    {
+      "file": "33CEEB34577CB3F7_epoch0.pt",
+      "bytes": 161012313,
+      "sha256": "dee4a3df3c3d3f923c89a4ad759caa19bb6a2ed6f5584db09672ad797cfb7309",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "daeabc36daa143226953564e51ecdb5162e14ea85d347d59cd249421f58f8c8e"
+    },
+    {
+      "file": "34E6C44DACAD7776_last.pt",
+      "bytes": 5461384,
+      "sha256": "a6cf383f63a26c025ce5ebf0a049037a596bd026ff15a8e800a0a2d231333c59",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6c1d7850311ba9c0c70a6d16c221f2d856c3a32b9a0f4ed2331a116c67b59589"
+    },
+    {
+      "file": "34F983B8D4C9A82E_epoch80.pt",
+      "bytes": 21189814,
+      "sha256": "e1e6260b99707bf05c87326b85cf2d9157b63450a75d2ae2fbb1bf3a40952913",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f68ff46c6f1ff5b65db4f61931155e0af73d6ef568d030db108fac23e473fd75"
+    },
+    {
+      "file": "37E6DB28ACC941A2_epoch5.pt",
+      "bytes": 161012660,
+      "sha256": "00a0719f874c93f53c6eba9919a550cd9a63ad238d11bc79d8bc40b3facc23a8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "286ae8e43ed577b549fd4f193cea5c7975bc09582254b1df4bfeec8ff37a161a"
+    },
+    {
+      "file": "388F263777EDB302_epoch15.pt",
+      "bytes": 161013940,
+      "sha256": "9f854ecc9fac29137ce5f80877ff801cdff30fb814361944199dfb7c0ad31829",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "986af57b2e3d4082fd0400a190ded14c500ae3868e68b736f9db583f824b26ca"
+    },
+    {
+      "file": "394205B6B3AE8324_epoch60.pt",
+      "bytes": 21214416,
+      "sha256": "b052c8237d64a513360f88a24608046123f449bde9303639679aeafeb87c7493",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a5843625c46160db5504c3d9b6baaa7c193b32dffeabb01903a7416a752e23f0"
+    },
+    {
+      "file": "3A07225E1E054BF0_last.pt",
+      "bytes": 5479953,
+      "sha256": "b4dd9c9e9fe51a6dc56c2fd6b8c0e8f060d0e3fceeb50e5bc547eac7dba8ef03",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9b9a36bd2f45c11986e110b339a57b2a453c98dde3844f4bdc724a18212a8476"
+    },
+    {
+      "file": "3A3FDF3DA6856A20_best.pt",
+      "bytes": 5479301,
+      "sha256": "7ac725639d1a8754731e490b07b2dee7138c51c21df5062c74ad0b27173c8367",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "12259af27838e889b26f7785f82bed63ff386cef4e0d82708398e7adee710807"
+    },
+    {
+      "file": "3EECB5523C6F52A4_last.pt",
+      "bytes": 40473196,
+      "sha256": "ca8f2ffd1003a6cd67390d04ed5ef7ba3964bcc99872b9ef637f148e4dc7cbf4",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ba072c388f576b4bbc5163922dca822edbbd243dd0961a864ae5f6b241bad1ca"
+    },
+    {
+      "file": "401CEA9AB23AD192_yolo26m.pt",
+      "bytes": 44255705,
+      "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "40BBCBC0475054AA_epoch0.pt",
+      "bytes": 161081868,
+      "sha256": "b42ad524cabd50761b06add743e21bef72d8f04648fb7affac6e945019bda2af",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0001ad2dea0a493d6f13b0345ef1eb9a62b524014852203625f08a3694a6dd39"
+    },
+    {
+      "file": "42F692F1A39E2741_best.pt",
+      "bytes": 5479953,
+      "sha256": "b5cb3ecacef54db73d62ff86260399f3858e74693cc728108148b5fc242ef816",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "fa3403a2b8a146266100580187637eee827b2af029d8cdc65bd5c0a3386c0428"
+    },
+    {
+      "file": "43ACB2A585EE4DF6_last.pt",
+      "bytes": 40487013,
+      "sha256": "4b8216886ffbdf27d9d14acb39b79714b66076f173752fd671f747a538093b60",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "227d00bc826d794b8cdf995f34f9fab719b78fc16c1eb962bbd1fbe231940a36"
+    },
+    {
+      "file": "4435353DCEA35EA4_epoch10.pt",
+      "bytes": 161013294,
+      "sha256": "3d9fa06580b3bd9e5e9eee20086001f01a8c1df0e50cef349eca0b9c3f7e14ce",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b52989083e3a78bf51b20666d8681d8941b15888ada29bc919fdedb181cef7e5"
+    },
+    {
+      "file": "465C38BF5084AE02_epoch30.pt",
+      "bytes": 161085418,
+      "sha256": "fdcf31500646a9fc6a95d16ee7bd7f02d2896fd7af77b3b28f5d7dcb98595adb",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "3074499a1ea85a2ab0b01fce1aff55169c35e54c24b78e6a7a0d2870b0412593"
+    },
+    {
+      "file": "46767B1A9C3720BB_epoch70.pt",
+      "bytes": 161090538,
+      "sha256": "511613e865d50a3faa11f27fa6a76b1f789f7eb29cf87bfc573af2e54a86e500",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0c666e4f203e11585a009570cafffb221fe09c77dcaf5a5840683d30242559d6"
+    },
+    {
+      "file": "478E8825106CEC3C_epoch50.pt",
+      "bytes": 21213136,
+      "sha256": "9de2ba7f024f2725c128c26d510c458254ada2062cfa8f00cbe3b739dd26933f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "3ffb116649063057a422816ec07762881166bf88d8614bbf5ea80706c9eae03c"
+    },
+    {
+      "file": "47D6B96364353515_endoscopy_multiclass.pt",
+      "bytes": 6210313,
+      "sha256": "47d6b963643535155434e36a26af6c2042a8c22147245824f8fc9645183a31aa",
+      "role": "runtime",
+      "restore_targets": [
+        "models/endoscopy_multiclass.pt"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "4865D797497A5747_endoscopy_multiclass_v15_recovered_candidate.pt",
+      "bytes": 5473001,
+      "sha256": "84bdb0fcba6759fd8047be2a52737ba8d2bcb2725ab6b1794eb5dbd175b18ea1",
+      "role": "runtime",
+      "restore_targets": [
+        "EndoscopyAI_Software/models/endoscopy_multiclass_v15_recovered_candidate.pt",
+        "models/endoscopy_multiclass_v15_recovered_candidate.pt"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f727906f68684fba1d4641480f7f1bebbd0f7eee1bf34d654106632b7e856b83"
+    },
+    {
+      "file": "48D964DC85203A55_last.pt",
+      "bytes": 5453327,
+      "sha256": "0e177478ce6be4d73ec4ce3e4214e8b0fb8b06110910df296e3aa82e45315741",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a32bbb3dc3f1659dbf1a29703a1b8db29a8c78341a0fcd1522e0da3f4b9309d9"
+    },
+    {
+      "file": "4A502D62C454E4B3_epoch10.pt",
+      "bytes": 21194904,
+      "sha256": "4c97b8b1321d4321de5327357e323ed4c3bafbaa521dd3160a9d26bb83f12540",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9a58e26be0d20cfa2c563ed33f5f75ce0a42205504cc4ba055a29516dfdc1759"
+    },
+    {
+      "file": "4A5FB8A0E3AE043E_epoch90.pt",
+      "bytes": 21218118,
+      "sha256": "6cde6653a928d8293b9463df4aee0791d941fdc0bc93ccba428b2690d33c5cf0",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4239662f774bb0ef8c1628f552f4ba089a3473ab6704c32912d518d6126b6745"
+    },
+    {
+      "file": "4A7FF7DC48AEEBDF_epoch10.pt",
+      "bytes": 161082859,
+      "sha256": "7d100c5a2fab4601358b1cf3fd60cbd43b0cadd8e4d85b79cd5607cad6f728b8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9488f2743200b5b4d7b2b656f060fee743429ba326dde8e0015f1cd1ad407427"
+    },
+    {
+      "file": "4C332A7D2DFD28D5_last.pt",
+      "bytes": 21179974,
+      "sha256": "b050326aba3daa8ba62cfd7a67d6d6d76910a5caed1e5abce3d056438ee55e77",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "41c868838fe288c60173fd62a394d5a42032c6ffa58cb3a38f493de19491afdb"
+    },
+    {
+      "file": "4CC1D6DB674E7338_last.pt",
+      "bytes": 5490972,
+      "sha256": "712cc540306be4f4d09cc51aa718a94e4534458962fe7e244439bcbb8fe2cd91",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c63a574c60bd40850fa6a29302a663d00e2c30b0d7a738e0516280f1b1cf137d"
+    },
+    {
+      "file": "4E324DD0542541EA_last.pt",
+      "bytes": 5479301,
+      "sha256": "32e89117cd7ac192c6c8fffe8b58577f84e1609f058e8d513db941639927b2de",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "30ecfaf09240db4a4d333c64d5c2007b1db739696b1748aa44e82ed4cf2887e4"
+    },
+    {
+      "file": "4F402C20A3132DDD_epoch15.pt",
+      "bytes": 14417389,
+      "sha256": "ef93d6236c86086c694e6ee854d820186a1cf3d5637bffa7c3990c229ec31019",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b64b8f2d028b2fe5ef50cd88d4e7e453ffce31ac371ad59ef8993635919f36f2"
+    },
+    {
+      "file": "502C5072456A6319_best.pt",
+      "bytes": 40474219,
+      "sha256": "ecee8ee33420989546d7627fc8843c1c2c9c52ab6ec8a61890f22a46a1bff52c",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "73a9dd5d8ddc56cdc66e7482ab210e60680f7e00f7e22e3e669b341e360684c0"
+    },
+    {
+      "file": "5065CA3E3575A438_epoch80.pt",
+      "bytes": 21216976,
+      "sha256": "29186c002b2b914e03a4734d1330a890ab5b756c3179bd86a30d6239423f9186",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e9d93ad516e2a2c04683afd269ed04e7de38b73b2c159ab594805b7750fdbc13"
+    },
+    {
+      "file": "51DAB7541C2718E4_epoch20.pt",
+      "bytes": 20701720,
+      "sha256": "e03a5da1bae5ebb262ff9c891e81aedca53fbf3c11a2078658b8caaa192ad689",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1fb55ca5b0aa10f6eacc4ce4a05fba27a518cac490390e9d7c9238780bfe4749"
+    },
+    {
+      "file": "526B20D448F52238_best.pt",
+      "bytes": 21158350,
+      "sha256": "042c6de622ff4ce05e31d5481f79b181a060f565c2d876182367565260c0f5d5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "2f80712f4add05f1be2bfd1f5f1e7bb0280254178af8618b37d9a18f79bf1184"
+    },
+    {
+      "file": "54CA72EED048545C_epoch20.pt",
+      "bytes": 161014574,
+      "sha256": "c5d8ed0ed39d606bb3cef1079fc7cfc6f2921b46cf331d52e829fa610828e6ee",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f9cfd1fd04c0c037f76834654b712417e5aae9abef42d062730e44393826d245"
+    },
+    {
+      "file": "57C051008377EFC0_epoch40.pt",
+      "bytes": 21211856,
+      "sha256": "c8d77fa1d0421925d3410753f0adc179a6ce5a0e040d20e18d2c060cfa94d1ab",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a101cab84b39ea51aafc790c83ceac1996e7d1ec909a53f339adc58e247d536b"
+    },
+    {
+      "file": "57F75BCB097D8D2E_last.pt",
+      "bytes": 5483657,
+      "sha256": "77f823db91ea89b126407a5f7dbecbbc8aff0ed0b469bb6d20ddb6be853aa0d1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "84cbfe5e8972b2534f2f520b4e877424ea8e9ef7337249900f477c8c87dde667"
+    },
+    {
+      "file": "5867A798A58CE0A2_epoch15.pt",
+      "bytes": 161013940,
+      "sha256": "4b4b6db971c1d4bd9caf02be18642fd4627a5c880f0f89bc3531efac675e132b",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "10797d1577ae05c7e32940d2c1a298fee48c653d0e7c787ecb889d9c18bc575c"
+    },
+    {
+      "file": "5CC0F3954DEF2654_last.pt",
+      "bytes": 5473009,
+      "sha256": "cd69ce8eef00d6564fb6dca199653ab348a53fcc87692bfd169b47de13a60f77",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f7f2ba8e82490f6eb8ff5e18d2a7d09df5d55c674ef9158841ba73d9971a219a"
+    },
+    {
+      "file": "5D974684C0A36AA2_epoch0.pt",
+      "bytes": 21193909,
+      "sha256": "bca0a9e56c4e820e4a43024ff176a0f174527ed5405ce99df75b3c379cd47c30",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1895ee56ab01ff7f34c3ae497242f7d6733f25eff9f980fc846a4c69c9430654"
+    },
+    {
+      "file": "60A5F47783E28FFD_inference.pdiparams",
+      "bytes": 4692937,
+      "sha256": "60a5f47783e28ffd0db4897fe7626ec3b6fbe92511171e6f2e3677f45d7b9c83",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "PaddleOCR weights; retain upstream terms",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "62095068A284D3DE_epoch0.pt",
+      "bytes": 21193920,
+      "sha256": "8fbd5cc0144974acf020fd979ff7e5d7d975f6ca2113c2ad8943aab9094ec175",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1bc2ef995b2ab1dacefee93f67956509a1f9b92fbde506e0ccf31ee9b653d863"
+    },
+    {
+      "file": "624729F3CD08D6C1_gerd_model.joblib",
+      "bytes": 1196253,
+      "sha256": "624729f3cd08d6c1091dcc86c1696d387427386bee64d72ec13dee8ff1795f7e",
+      "role": "runtime",
+      "restore_targets": [
+        "models/gerd_model.joblib"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "62757644C93C2AB7_epoch0.pt",
+      "bytes": 14415754,
+      "sha256": "60cfcbd2aa9131ee3e62339c1989d71ebcc80a5942bdc1f5b0748a69b980f3f1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1eab35330542b4b7587b534067bf19256348c077a4bfbee96cf047ebde81bddb"
+    },
+    {
+      "file": "6351F5A54BF7375E_epoch5.pt",
+      "bytes": 161012660,
+      "sha256": "d066e86f0fc657f9ca36c646bf27d763dabbdb41515dd7240b0ac0bf9e5503fb",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d0666214cfab6318ae44498c395519c27624aac58d68419ca43e7235d10bb8c2"
+    },
+    {
+      "file": "65680C7E83634876_epoch20.pt",
+      "bytes": 21196184,
+      "sha256": "4e70353ee9edc2a174c418bebfb80599faf8a86d3bdedc3c8f3c5f897485ce37",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6da15614feba118f6e099dbcc99be15a7a372d727f0f090e687f5495c4421390"
+    },
+    {
+      "file": "669A96125BF12D6B_best.pt",
+      "bytes": 21201390,
+      "sha256": "b324ae919138c64af8c34dd1328c578a496ea37b275b2f38582a021e23684111",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c0fad2af573625dee7f70b788f2e87fcf7ffda6ddf66adf896b327c645427a91"
+    },
+    {
+      "file": "67472851A8B9532F_last.pt",
+      "bytes": 40474219,
+      "sha256": "18f6aebfb84d8032d573abc7f922160179ca81bbd4251567d1d7046aa9b72e0d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "810664b00f44117f9cff38dd25fcf38c555a2e01e2484b48450496f54d04f843"
+    },
+    {
+      "file": "67A4626BA1577D3D_epoch110.pt",
+      "bytes": 161026093,
+      "sha256": "1b17337407ce1032e7e5b54119bf90a1c41b646d782d7d8d8c9f5140c4983526",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b87ab039a598739aee33c662e0b1702973a159b17903d7153a633e0ce548bfc3"
+    },
+    {
+      "file": "692E39B3F52D53A6_epoch0.pt",
+      "bytes": 20737753,
+      "sha256": "fe824af9c19466ec86c9510760d1e74d476bdc0bad845aa55a99bdd23659ec69",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "41248eb5871c360a50d57a019c0a34ab26b61ed988ddf7c1f3e6a877b6024d84"
+    },
+    {
+      "file": "6AB6AAC9B3151031_epoch5.pt",
+      "bytes": 161012660,
+      "sha256": "b26895cd260cf321b69e6ee133c19ec182d10fe19827ebcfd7835f476019d389",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "03c4b4ca55f760046ba7b62d8f39a71abf26a52b6a3e531853dcef5512bf3574"
+    },
+    {
+      "file": "6DC7643CA0F6AD75_best.pt",
+      "bytes": 44000330,
+      "sha256": "6c181c7d30ac058af16c1670768519a243f4ded67a04b86652ad7498ef9e6ab0",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c2b095f34b73fef8022b99ab5b0394481c67358acc12f72a16e8d8d131104f1f"
+    },
+    {
+      "file": "7123A046939CC2E2_last.pt",
+      "bytes": 14407167,
+      "sha256": "c2fb24cc07c7bdc79758c6f5c518aeed7c92c2a6dfaa8fd4adab149e63b21d84",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "97f54acefb1324e6558213d8ffecbb221efa45947c30f7b75cded58ec843f281"
+    },
+    {
+      "file": "76EC051977D3AA4F_epoch80.pt",
+      "bytes": 21216838,
+      "sha256": "810ffeb9adda7487abb8c30bdb3b96a9b16854ec32cea0e6375f0072c83c5ad5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "2c01c74593d08f8f13b1fe3537574bbc96451680bc53c09ca35439e6aa647b17"
+    },
+    {
+      "file": "77D33FBFD737705B_last.pt",
+      "bytes": 19167303,
+      "sha256": "fe2497b7781b94737b8a807ef2399f8827e85c5508df108d53f38a464f745063",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "3912a34a31243093fffd3f2f43f4ca49ab766c03389edfd0a8d88f8de7ec6316"
+    },
+    {
+      "file": "79826FB449D20C35_epoch40.pt",
+      "bytes": 21184632,
+      "sha256": "65f27c8593d186b3e38393f3e49451380f15b267797a6d1f15e6419aec30355c",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5fd8e8ed79aa4425f3722be490d016bba76636026ee6e105c20fb53fea71d7ee"
+    },
+    {
+      "file": "7A06303BA2C3A78D_last.pt",
+      "bytes": 5479182,
+      "sha256": "4bbd709f3269ff851b8cfd43b4f369069d3015d23e7bb067743018566b3e8f06",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c5f30c5962889495bab662404b6a78aa22d5205d12729328e983170b4ce3b083"
+    },
+    {
+      "file": "7A27B32195337C72_epoch70.pt",
+      "bytes": 161020974,
+      "sha256": "b0023e488480a2ebaf801b2205811b63a8b8d6d330cd895886ef62918a629876",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "741642b5304c4c58c4c99f650dcb6c2aab6fab1728a5a975ce8d33d1de4baf79"
+    },
+    {
+      "file": "7B3001302307E2A6_epoch70.pt",
+      "bytes": 21215558,
+      "sha256": "d83ffa9b2cb3704ff477d65167c90a58307abb1ac83e97e3ed4cc270710df6bf",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8d7333df7bdab4335f1a6f2a6ddb0c28f2cfb15588b5cd4cc3f523f9b5369500"
+    },
+    {
+      "file": "7DC396A9822DFF04_epoch5.pt",
+      "bytes": 14406911,
+      "sha256": "663a9fd05a08e8ef47621b66c531a3f330b1bd3c67a2baba8a45fa8346d386ea",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d5a3cdae668503a3349c3f4cb35e4253d16c44c46199dd1ea638b89da2c30144"
+    },
+    {
+      "file": "8062621074725DF8_best.pt",
+      "bytes": 5458858,
+      "sha256": "bd0c2a02d5dedd4e2d404b92a1d968a8f3711eec2aed37befbfd6ae435824e11",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b3540c825b4146d422473e14f792a78451e62bda3bee0c3668326d402b87b443"
+    },
+    {
+      "file": "8086261878131D03_epoch0.pt",
+      "bytes": 161012312,
+      "sha256": "5376578c25cdf6750e640dd45758ea9dc791bb70f7c60e0be69b72edd3887473",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "49d1c4d179c35fc3b1d9bb79a3526c9c562ff88654125841e9f28bd5076b5b91"
+    },
+    {
+      "file": "8370CD450BC23AC6_endoscopy_multiclass_current_best.pt",
+      "bytes": 5518234,
+      "sha256": "8370cd450bc23ac625ab91207af8c349f4333f4ff6ea784c1f4cc16786163072",
+      "role": "archived_placeholder_not_a_model",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false,
+      "archive_only": true,
+      "format_notice": "Entirely zero-filled historical quarantine placeholder; not a loadable model and not counted as a parameter file."
+    },
+    {
+      "file": "83BB0AF937A4B531_epoch0.pt",
+      "bytes": 21206887,
+      "sha256": "e7b6e8caf6f823167b10da22309d884ab4fd7e3ad4fdf004b50f49ccf11566dc",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c8a6bf9ec917c5db640cde431997b02a27e295b5d7ffa7e8d3c2681e56b2b673"
+    },
+    {
+      "file": "844D81C883FCF510_epoch0.pt",
+      "bytes": 161012304,
+      "sha256": "d43afe044ecec9703ae719db9d58ee48d93e96387798f88af67bd0ffe1bc6ab6",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "63990e2edb960b42a5912170f4b100dd61e3c9b41bb31b584424369ce24c0d82"
+    },
+    {
+      "file": "8494BD34874BDFA3_best.pt",
+      "bytes": 40474219,
+      "sha256": "e46e22aaefea34cdc9adae09139f95dd384c3eda431aa389a612bd5f51192ed9",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ad91697954280862c430b3d2dfec3efa6a5961c43daf7366ce2f5ad1268f3f1d"
+    },
+    {
+      "file": "85006BF2BAC336C0_endoscopy_lesion.pt",
+      "bytes": 5450649,
+      "sha256": "3f0fbee1ec1335280b894445e8da5ffb5c1fbe5573e06decec8de582ca7c3e2f",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "60148d3cca54d43fb42beaec6391c2459c767300be8f018f8c90d142b904aa6f"
+    },
+    {
+      "file": "85A76FE86DD8AFE3_yolo11s.pt",
+      "bytes": 19313732,
+      "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "88EFE38D8CC1A05B_best.pt",
+      "bytes": 14406833,
+      "sha256": "c356f05735d160e014e8fc23bbfdf60b7976e154e080a92cc590245bcd2ecee6",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "91c605c4cb3678268709fd67671fe06961096c01aff93319e75d8c6d7914aa5c"
+    },
+    {
+      "file": "8A1A5A56952EC297_last.pt",
+      "bytes": 5456505,
+      "sha256": "e007b6dcdee1242a06b3ccce0a58c250f8efabe3201941de535ddaa151f902ba",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "fde0b71a695904a340a6806ca9ddf31927cb0557a95ef1f8ace02fd5a42f1586"
+    },
+    {
+      "file": "8AFEB23E60C1760D_epoch90.pt",
+      "bytes": 161093099,
+      "sha256": "718b22da9d26734f0154d0262125b41aef464b9f4608fe09389227a98147c986",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4e91338cc4b65656bcd6a651d58c63ecc399811d7810868abdfbe2d6a75baf58"
+    },
+    {
+      "file": "8B2B06C4030C6192_last.pt",
+      "bytes": 40474219,
+      "sha256": "1d53d8625737afa0aaa45ce41fd6acff25983ac01405edd18deab746564d19d5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "143fc0f3704013de5611d79b682d2af0b0a350b34cac33438983ced76d8d556c"
+    },
+    {
+      "file": "8D49AED3E293BDB1_epoch50.pt",
+      "bytes": 161087979,
+      "sha256": "d4f6f71299ac890f0fd89dd64a1fdcce2447ead6f912b1d159fdd0d5d3aec2ef",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b11dfdddededfd3bdb4de46e83f3132afa6779f31b6f993797f9d68d3d99d7c4"
+    },
+    {
+      "file": "8D941D5FB2F15BDC_endoscopy_multiclass_current_best.pt",
+      "bytes": 5501247,
+      "sha256": "dd6cfd2e69a7a3a91fedd35ce4cc22e3cc51129e05cdeb12c5c7774eea1c9b38",
+      "role": "runtime",
+      "restore_targets": [
+        "EndoscopyAI_Software/models/endoscopy_multiclass_current_best.pt",
+        "models/endoscopy_multiclass_current_best.pt"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ef1231cd9e352a417f8d91a1d79624dd877ed64856cfb49c4b68b48b3fb1de92"
+    },
+    {
+      "file": "8E0E95CA575AA7D0_epoch10.pt",
+      "bytes": 161013299,
+      "sha256": "57819b16466df063e55643f2314770a1a142aa8a2da362bbfe7a1633e4070cac",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "00ef8b7b5bbe17a0cddc630d1ecd3081c6545cebc3449298ac7d67797828facc"
+    },
+    {
+      "file": "8F6B276ECE459850_best.pt",
+      "bytes": 5453327,
+      "sha256": "b8fa03c78ad118c991c1367f4d560821d5dd66ad318f07e86476545fa21d19ed",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1cdd39c59f52c0572dded5b9f554883b2116ffdfee924705485c5432f38f3cb2"
+    },
+    {
+      "file": "9031F0F49DD47D8C_epoch20.pt",
+      "bytes": 21182072,
+      "sha256": "5d459836177e22032f57fb235a8f62638dc03af36827b857c0ba1cd17b45f549",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d4b74e16fd6ad95c54b2e5cdcfef9954f8ff43e72a6e7b2ec6bffed3987e1731"
+    },
+    {
+      "file": "908776407EA7571F_epoch0.pt",
+      "bytes": 21193921,
+      "sha256": "4c53fdcffb3c5282c18301af84a2dc386848a956bc1815db1934bb22b2c34c94",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5518f903558e388cca7ba2ba48207bccf92d1abb5cd4441237b3fea803566cf6"
+    },
+    {
+      "file": "90EDFE7726DDED5C_epoch20.pt",
+      "bytes": 161084139,
+      "sha256": "3c72e724ee1c95c43b3b1ba6f1ec88ef59ba59fb610bc922f71681da064420e6",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "189fd2c1bb3048cbe3c0b0de821ca2e4285126e257d38e87f67a056748f69443"
+    },
+    {
+      "file": "92572C639279EB40_epoch10.pt",
+      "bytes": 161013300,
+      "sha256": "57a031beba9e6d663554b30a4f5ffbe8bfa00b51f67363c9f25767cc96a83374",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f68a96de326a1cfe787856a40e0e6afd28879da92dce2995557b046b64045426"
+    },
+    {
+      "file": "92B91602AE65E1C3_last.pt",
+      "bytes": 5461518,
+      "sha256": "fe230cdcf6222b9908fb8efae8307b6bc64b84f1850f3c5f0d359ce295fc6a4d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4516089fac34135f0b85d61b7b6784d0aeb7a183173a856bc7ed7e242b986cc1"
+    },
+    {
+      "file": "92DF2E9D123682FC_epoch90.pt",
+      "bytes": 21218255,
+      "sha256": "d59f614059ad46b42ad412793637156c2f3671d74ae2ae3e17f6387e287c7a4e",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e70d0e635b81a70e75bcba13b4db330aa90376f12159b1747a081a2e58d1e57d"
+    },
+    {
+      "file": "9314C86BCF71343B_epoch40.pt",
+      "bytes": 20742585,
+      "sha256": "94001d90d3652137edbbe221b0a418b1dc3ec11c00792818cc6132a3fad04e36",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e9424d0730c58c26fd566babefb1d3a9729a6bb71b10ef8161296b7b74e57053"
+    },
+    {
+      "file": "94E25748A5C68CFC_best.pt",
+      "bytes": 5490972,
+      "sha256": "e140de927687aa5f87b93d04f9bd23c9fd09b74c3a9e67e80a0ebbc2f7c31121",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1fe389a15f53010238326d9e81147c654aa206f82d5d6fe6513bd920898472f0"
+    },
+    {
+      "file": "95472CE1960E10F1_last.pt",
+      "bytes": 40473196,
+      "sha256": "fbdf41ee6d71b0c38db9bcf68407fa68057ea167cf0d0fd6fd3b04332a63840a",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0e2c87d71237afc4fd8ac9e29ac782db5842a90a4c27ce4f76a8167896349241"
+    },
+    {
+      "file": "99AE4BF82E7D6351_best.pt",
+      "bytes": 40487013,
+      "sha256": "78174ebe255c295276a9aceb6fbb99faf20f3c73cc166d683dd3e5f2d3c5c064",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c47f90d68ec1e3bddbb7990007a6d7bce6d7182c56c9fd9473599be5f4804e4e"
+    },
+    {
+      "file": "99C5FEB743CAAE77_best.pt",
+      "bytes": 161089503,
+      "sha256": "7222677d3a93a668af520e4ba1c593eb261731dd5c39ea415975b343dcdfddea",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f02379f1767a9d260e61ebdde89405307bbc7ad833788a8441a063085fd154f3"
+    },
+    {
+      "file": "9B09CC8BF347F0FC_yolo26n.pt",
+      "bytes": 5544453,
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "9B1AD703B2AC305D_epoch20.pt",
+      "bytes": 21196193,
+      "sha256": "37fa91c4f1bd828ab5c54e5afd33600d4bf20bb6742ad59f12159313a62ea280",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e76375dc715129352f40f4bb838a8c37f3de7d20736f6b1dc82e35017a69bc4c"
+    },
+    {
+      "file": "9C8513CD51C23520_best.pt",
+      "bytes": 5494320,
+      "sha256": "37244cd0a5861034ed3cd424dc2232a802cd1a038b6984d5a0d9a91cac1d89e4",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1bf563af0438305dba4436c2e87dc29e2a15c80ce3ac98086f9f97a1178cf7f6"
+    },
+    {
+      "file": "9D2B277772407DF5_best.pt",
+      "bytes": 5460618,
+      "sha256": "201d623341a6c3ef4a719f66900519c8f2ee158aab1796218c7cc305b9c960b8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "cfaac000ced5ed9054efdcf9f5a1c95f55e7abfdd7d912b7d8b7b4dcf8eac07e"
+    },
+    {
+      "file": "9E0D760BC03772BE_endoscopy_polyp_specialist_v23.pt",
+      "bytes": 5483866,
+      "sha256": "9e0d760bc03772be051dae2cbb49de89634d6492463a94fbc20268be4c22c834",
+      "role": "archived_placeholder_not_a_model",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false,
+      "archive_only": true,
+      "format_notice": "Entirely zero-filled historical quarantine placeholder; not a loadable model and not counted as a parameter file."
+    },
+    {
+      "file": "9F07D2ED19CB4126_best.pt",
+      "bytes": 5461384,
+      "sha256": "73a8a00963c96411743448f393a0a55c7ca5ad6425beb03ac4fba195a4fc8cc0",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "cac5eb309e2b20d23a19369ee7aae8bf58289ad9c47381c43cef194a5743b7f6"
+    },
+    {
+      "file": "A0DCCCDC6B837757_last.pt",
+      "bytes": 5528839,
+      "sha256": "af7857701f402d1fc30fd3778526e5a8a00a4a77777a3761aa924451f99f20c7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "880c96df304abd8f548fb2b6808c7b8fadda4a2f10c77f5a468b6cca94c12eec"
+    },
+    {
+      "file": "A1733B9724CDE09B_best.pt",
+      "bytes": 40473196,
+      "sha256": "b8563fa59c48e337812bc6b49bdaa2c1ed590d7fe7c4908e1df8cac34b6e3547",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "9020d28d70e126eaa4e4c56886e386382b13b951eefa75cf90dd7888b3134bd3"
+    },
+    {
+      "file": "A21DC46C6D054263_last.pt",
+      "bytes": 21159629,
+      "sha256": "01ea4c2182b96ebdee65bc71d576c18e478e2b9442560f7a2dd4ec70d27980f1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0d73f52bf045e876af8293ad62283056874ab6839511c99d85e2626e0cc36761"
+    },
+    {
+      "file": "A5E2395C61280FEA_epoch10.pt",
+      "bytes": 21194910,
+      "sha256": "fe41e9bf446e7e2043a2de922285f941a11032a7300af9fa722b7274ad8c1d95",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5dadb5e3ef62cba88d5a0c9c1d2bf92c089c7423945a466aa632bc6574c91002"
+    },
+    {
+      "file": "A87F073E21FB81D9_epoch100.pt",
+      "bytes": 161024814,
+      "sha256": "f13500405b87e1b9a355eaa34a057c93c8e47109ea6cc262b2e6ba354f33cb05",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a6f4d365287c1aecd696b38a7ba4d1249f1a2c9794445e78c6aa0798cfc99d53"
+    },
+    {
+      "file": "AA3974B5CF54C1EC_epoch0.pt",
+      "bytes": 14406558,
+      "sha256": "0abfe5389ff07f14b6c17003dfc6da4e579d8f8dbfc1e3bc6a7cfc432fec78a5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "931ad08ea0efeb06258e828ff10911e67da7bac190f340be4e260ee466d67197"
+    },
+    {
+      "file": "AA9B89A8AC07947F_epoch30.pt",
+      "bytes": 20741304,
+      "sha256": "c20d87d14957d595c34cfd28443c52e9c7de3016e4ad735765b11f806642b3bf",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e44b09b7d9b81dc8c1a0e26d05c9586dd4b929101068764abbf66644054f21d4"
+    },
+    {
+      "file": "ABCA1C9C444BC009_last.pt",
+      "bytes": 43993974,
+      "sha256": "7e0afd1c390fc9ff16badc481453baae3e612742785369026cfbf5fec9a86056",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ef7ba17b527404475cffa6f3407e4f427c06f6c876eab265a39781b2b6fa702d"
+    },
+    {
+      "file": "ACC6AD8987A7EDAB_epoch20.pt",
+      "bytes": 21209296,
+      "sha256": "da43d3069a5e16ed784ed3c187430a85c3639e22138d141193b2ffae44d11e85",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "232b3d44398bdfccfdea7443889f6e4203af2452067ee50dac14e60d92dd1034"
+    },
+    {
+      "file": "AD8EB75F1243A814_epoch60.pt",
+      "bytes": 161089259,
+      "sha256": "868b6d12682d865e49d99fcff4391f2b4fa2d0afa59dd572e8f4598aae3cb405",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "20d56caffa285d8c43b76e704ab56775280d8900fc9b31f50b0e4607c09d2c96"
+    },
+    {
+      "file": "ADDC0942F56C982A_last.pt",
+      "bytes": 5466090,
+      "sha256": "2875a8f2321dcc0cbead2c8d68de65c47478b03d66b508b2d5d5080f70e8eb78",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6cd471f4db88c0fe98f9b8bf8cb4e103175be9c8c6965e6407c4e98685d6d76b"
+    },
+    {
+      "file": "AE7355CF72CA4DDD_best.pt",
+      "bytes": 5461518,
+      "sha256": "cf387dae7286969b06b7c3fdf31a211df15ec41a8abac4b65ccff2a7b8bd5025",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "141e2e77ed313b2f817236cdd478ce2aa81480394e906d251d3fb7ff2db21413"
+    },
+    {
+      "file": "AFA1820CB16C1FD0_inference.pdiparams",
+      "bytes": 4692937,
+      "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+      "role": "runtime",
+      "restore_targets": [
+        "EndoscopyAI_Software/ocr_models/PP-OCRv5_mobile_det/inference.pdiparams"
+      ],
+      "license_note": "PaddleOCR weights; retain upstream terms",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "B1B3AA5E8DD3AB6F_epoch80.pt",
+      "bytes": 161022254,
+      "sha256": "1373acaedfb19c2fa39a006888accb13e7c93bbdb83af728f093ff1e55850f5d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f92822b3751ca2ff4a835de75f3ae019d9bb62e9255af750cc7b387d84486317"
+    },
+    {
+      "file": "B1F7E1831CE5BBEE_last.pt",
+      "bytes": 40511232,
+      "sha256": "36f921c2a12b439ee8b4c7eb8da562b864ec24e693b5be5b7cf23cac907d7fe8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "57044b0e8aeb6cb6e8dabb24cd0b7c474b5ee760b4bc7c6e618ca861db0caf1e"
+    },
+    {
+      "file": "B2C950CA9A3FEFD9_epoch80.pt",
+      "bytes": 161091819,
+      "sha256": "a37d88d47241ce07b8c026043d9997b761d047b4a0005ed0967ed4dfafaa78d7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "becad04d8df006f4969f7598bf17f74c0404e30272a859e6421acddf13833b02"
+    },
+    {
+      "file": "B2CBD254F4BF7EB9_last.pt",
+      "bytes": 21201518,
+      "sha256": "356a48399db9e17db20c93313433e1a056e3e64cf36a61558d578f21a7fbd928",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "895c60b82bf9889c9bef1e1e11136563b0488f1882ae7de6b60dd7748ba52e01"
+    },
+    {
+      "file": "B48F2352A7A23DE1_epoch50.pt",
+      "bytes": 161018414,
+      "sha256": "a0e5070207a6d67ba2daa2ccf0af30ddbb382518117d07113d6fea154e077950",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1adfa8e0af82643420ff05dc2f161e1d93853ca9b1fefdff806579865a3a6e46"
+    },
+    {
+      "file": "B4B0FE1DDFDF6A1B_last.pt",
+      "bytes": 5458858,
+      "sha256": "be4d59af08d88becb5714000243a40dacaf501959b7fe9e64d828d2f6789b074",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "372a40838be0a20a1431d129bdcf183591d6066a9b33df2f73aafd5084f665f4"
+    },
+    {
+      "file": "BABDBD478E8A19F6_epoch5.pt",
+      "bytes": 161012660,
+      "sha256": "767b614ca47eaa4988eb8b7e5d8a22ec41f3d91cbc09831616b6623e00e0fda1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "998a98f39806a8b672d864cc50688d4fdf7de390898c2bbc926e6826278f5d22"
+    },
+    {
+      "file": "BD0ABF5565145CFD_last.pt",
+      "bytes": 5461387,
+      "sha256": "6ad8868a970e6d3a0fe7413decdf2d13c0ece25a8734cd2ebebc9fd4215232ab",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "fc1fdb3977f48ecd09d026fdbb99696f7ff69a0a4171f49d54ff75c4651a45e5"
+    },
+    {
+      "file": "BD974474C9A54A25_epoch0.pt",
+      "bytes": 21179802,
+      "sha256": "7fa03dff3a5b8110abde0f953ba5aecab54657750878e334ca6f331fe56b4c24",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4e33ee3d2698bdb631cb72cd202cb609cc019d9f8d97f077bbd4933e51cc3e95"
+    },
+    {
+      "file": "BDD19D4424CF28D6_epoch0.pt",
+      "bytes": 21207026,
+      "sha256": "7635e060589b6850fbeeaafb1c8085124bd8a50db94c9f0f85b7b16a027262e5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8d2dd7992e21907decc48b3e0b991142f75c5eefc256af92b41ba84e46b827dc"
+    },
+    {
+      "file": "C1144DA548349268_epoch70.pt",
+      "bytes": 21215696,
+      "sha256": "c60f9cfb469bf3d12ba3058eeb983406b71b20f0c00ee66d07d1ae042c2c3f0e",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "4d4ac30bbb7092816a8e825bce194648c9054b1a541083f738f5b1a2aa9e0606"
+    },
+    {
+      "file": "C38A72A09168D396_epoch90.pt",
+      "bytes": 161023534,
+      "sha256": "c826ee7ae2c86314b4391f84fbc2cf6e6ff8433a420c312c00c7ef4ab5085325",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "03ceab9ae3be70ceb272a376eeb663d84b01f485d42e994f3264459d8b142abd"
+    },
+    {
+      "file": "C5A59D6D136E9D6E_epoch10.pt",
+      "bytes": 21194913,
+      "sha256": "d6f3c62da3f0d44268d9e5b7c2439b4acb543ee9fa893fa89797a4c6bd035cb7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "a5ed96fe5905a3bfd503b0efae180780f60cba59532ca2c63e74ffb62fbee35d"
+    },
+    {
+      "file": "C5FD693099925DD2_best.pt",
+      "bytes": 19167303,
+      "sha256": "9ac73ffab7b123f1c87ad98b88d48d691cf10a221beaeee2561e39a1f774efe5",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "85c434b07aa93647d81e9b8bb622e556baba8519609de8f32511f2f047850c0a"
+    },
+    {
+      "file": "C6BAD7E6576501E4_endoscopy_polyp_specialist_v23.pt",
+      "bytes": 5466815,
+      "sha256": "682dd8c588f873084bbe014449393d1c4ce4d8598f45ad36122ac0f4cd16bf40",
+      "role": "runtime",
+      "restore_targets": [
+        "EndoscopyAI_Software/models/endoscopy_polyp_specialist_v23.pt",
+        "models/endoscopy_polyp_specialist_v23.pt"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "73b331bd1fb9ff69c57957c743eaf7ad2cb9731dfa41d0e89ecde82a39b7bbaa"
+    },
+    {
+      "file": "C97BA0904D958768_epoch5.pt",
+      "bytes": 14416109,
+      "sha256": "f9ec0da92c7c5c69524a4df82d52f0abcd93ed4c45fc0bcf11daabf962978658",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "032d446cf9350d84d656f852e35c57e0450cf7b5e4d7bb9c18cfb2451fcadff7"
+    },
+    {
+      "file": "CDCE1E2269DF5111_epoch0.pt",
+      "bytes": 161012309,
+      "sha256": "93ff7ccc5484e4b36cbcf2e17edecaf4d8d72eb446f6529cd1aed47d1345e25b",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "00710cb88da155f4f5621e39072998071e4ea58ac4e284ea785e995766a31317"
+    },
+    {
+      "file": "CFBC6A9DAB04A372_epoch30.pt",
+      "bytes": 14419309,
+      "sha256": "f6e622efa97ba2b0cf66dec8c2cd5496749ad9424523240710dd438e5eab4b97",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "1a52b22d0555dbd9a05174764b4fa56ab3d44d20b78ab297d0f32289b4631bdd"
+    },
+    {
+      "file": "CFECBEDC273842ED_epoch70.pt",
+      "bytes": 21188534,
+      "sha256": "babf95ad85844be23ad76405d6fe86b58a1f8ad0760a5296363070934d769070",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "af3ce89991d46d9f0ee2c12d13595c71b6a29bdecc59fce7d923df1cc8cc4eef"
+    },
+    {
+      "file": "D0A55D9F1F57AE68_epoch20.pt",
+      "bytes": 20740025,
+      "sha256": "59613c7ffda0cbc2eff079d6f6a99f409f13c269b751eb1e3584d5b873d53426",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "11ece56e22f224ebd32d658e3a6f344a374a3cb35c17e829c55f35cbf961c7f4"
+    },
+    {
+      "file": "D15A05D727C2DCEB_epoch50.pt",
+      "bytes": 21212998,
+      "sha256": "549dfb930226d3562ed365a63c1b97b9c5b1df0822cfecb453460a90da5495c4",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b711c5ecb70442fdf818c9713cc4854f1de292d9a8672633e3310c69eeb3c176"
+    },
+    {
+      "file": "D2D880FF35C8CC31_epoch60.pt",
+      "bytes": 21201304,
+      "sha256": "6818c1a579c2d9657200ed69fdd86602f6e8e475dbd95cbe425cb4818956bb04",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "50bf2bc0b2e5539a4434a3accc5a18b255b9ea2a250d8631dc6b9e342a62f9e0"
+    },
+    {
+      "file": "D2F768901E632414_epoch30.pt",
+      "bytes": 21197473,
+      "sha256": "905a18c4b830ed742dec98d1f1370cbb10f3705843283206adf7b45aa1b37aec",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d35715c30b5079be6d528b67ae49112e0b96194825cf4ff302f5ec03568791e9"
+    },
+    {
+      "file": "D3036C93E50F90C6_endoscopy_lesion.pt",
+      "bytes": 5498742,
+      "sha256": "d3036c93e50f90c6498360b46478007a5133c347de68e45afc00dacfcdf38da2",
+      "role": "runtime",
+      "restore_targets": [
+        "models/endoscopy_lesion.pt"
+      ],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "D5FFC1A674953A08_yolo11m.pt",
+      "bytes": 40684120,
+      "sha256": "d5ffc1a674953a08e11a8d21e022781b1b23a19b730afc309290bd9fb5305b95",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "D694EB45D8D3A1B6_image_classifier.joblib",
+      "bytes": 99780,
+      "sha256": "d694eb45d8d3a1b677e11ef583114a947b0de95de5e8b1a7778492a41faa4b2b",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false
+    },
+    {
+      "file": "D6A2572DA6887789_best.pt",
+      "bytes": 40473196,
+      "sha256": "33d2aa2de69c42c5a0369fad4e9d8273d237be3394746d2c777437c0b4c309ef",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e6be82ae1f93e20cefcb02c1be9be70150a1dc75c17f744ab05bfe421663fbc8"
+    },
+    {
+      "file": "D8C0B7F65F8557AC_last.pt",
+      "bytes": 5460618,
+      "sha256": "5ce9c6869b960c672357d11b39765ab565742a06eea0270df39e75af2ec2f495",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "17761303d1dd386c564373dc78a6ccb4a63473d0b3e6d07108ffccad8fb732b6"
+    },
+    {
+      "file": "D914FCB7EE54FDEA_epoch10.pt",
+      "bytes": 20738745,
+      "sha256": "6738e8d7d0e4a42ac661a371de3604eaaa9221a5a21491bdddf15a964baeb0d7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "d7dd434d8430aa8a4bebcaeaf5039a07e82776e88064ee60f735de799c9190f5"
+    },
+    {
+      "file": "D9182C35B07F19D0_last.pt",
+      "bytes": 5446630,
+      "sha256": "4a4e1788bf8fb770003025336daadfcccb4e2ec30981edd414c0ba1df80983f1",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "118b5b8783441c30f9386e16f595fca0e8c1b8bbf8783e44dea8b0194baa9d45"
+    },
+    {
+      "file": "DBB7AA2E6D496206_epoch60.pt",
+      "bytes": 21214278,
+      "sha256": "d4f6cdc59e2aa706f6ec658d70e5ee944bd4ab52abb7f0ef95f9c518cb55f363",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c9b473a11333aa53413bb8bcad5d60805e62799fa5140e0a02c8967c6a69eff5"
+    },
+    {
+      "file": "DCE6154789657119_best.pt",
+      "bytes": 40473195,
+      "sha256": "58aa728d9e116a5a6862eaa01a4f12bd4aa9cb6d15a055eed529ce31688ffca4",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "77e1335b138e21c3453358eb48f8ae16cc71343a89d98854ae4b852b70345280"
+    },
+    {
+      "file": "DD42E42315ACF14D_last.pt",
+      "bytes": 40473195,
+      "sha256": "4c7c9c0810e2a228187616c9d61e6f7aa0306e2667c3611d84cb47f1133ac583",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "f8def471fb3edc8a3b6ceb31807da0dc00183472ccee7c900c3e2c18ec9f656f"
+    },
+    {
+      "file": "E0049BA4AC9AFD96_epoch20.pt",
+      "bytes": 14429107,
+      "sha256": "209017baa9840b90564d5b13b0a493099b61ee7d8f9a67595640a6c4e6c587da",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8d0e7ed19107a0952164e86ac34f3f3345815633b22485b0b6bd108c25104dd5"
+    },
+    {
+      "file": "E15C89E8739B19D7_epoch40.pt",
+      "bytes": 21211718,
+      "sha256": "23ae803608dfe33a409c25f5771792adfd994edb438e7d6035cef3ae5c2e784d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0bec5ec38b2906ede44f2504fa64a8f92ab4afdeaa1435c8e6da92d1e3c48597"
+    },
+    {
+      "file": "E3000EC812ED66D3_best.pt",
+      "bytes": 5528839,
+      "sha256": "dc64d3c34f825319f2ac7ac667f9044d6e430e357fbed3480598be0fe4fc0c60",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "33ca16f301d6a85b71e7e933e02d433bc07ded43a8f58c6f0b4465abbd1d7359"
+    },
+    {
+      "file": "E3203D168D0BC096_last.pt",
+      "bytes": 40473196,
+      "sha256": "b2d775d21116b7ded59244f043d748e1fb4deb671bd1c4b6a1728f7b7134cff0",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8be3a6420c55431b1af4f714fe6b3abb755442238d4d07cdbd89999eaba6c596"
+    },
+    {
+      "file": "E564D91A932EA339_epoch10.pt",
+      "bytes": 21180792,
+      "sha256": "7379602ea741794affa8a434b8db1f98c2c36972b2e56e7fc3cc91461b294fd7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "828e4c0862bb341c90882c332df8802982b6fea6dbf04a5e65f2b7b18318e44e"
+    },
+    {
+      "file": "E89CCA4B42626D49_last.pt",
+      "bytes": 161094622,
+      "sha256": "7a47d3649bf35f687fdcd8aba798668808781ffe6f3ffeeef0656d548f60cc7d",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e3c3a8fa846a3f89db3c71331c40b7a7c25280eb6759f394b4ec02de1af84e5d"
+    },
+    {
+      "file": "E98A7DA079B6972B_epoch30.pt",
+      "bytes": 21197465,
+      "sha256": "93870ac469dc4aa986107aa6df5ae615c039597e278901d4306fd9af4db0e572",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "6a0b348919e84bdec73bda6cf15bba79cdb10f35561b33f046dd409186ced99f"
+    },
+    {
+      "file": "EA13FD0E2A29E3DD_epoch40.pt",
+      "bytes": 161017134,
+      "sha256": "4a15dcc5afcfce933de8511a2bf252e2b1315b86a3aa4962fa4952fb9b5c9306",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8587c83544ed8448f2842a222ff66dbf99207fb79cf456ba00f0d8c751ea96ee"
+    },
+    {
+      "file": "EB24588B34EADE33_last.pt",
+      "bytes": 5494320,
+      "sha256": "9b21661ee9601bcd19e5f96723ad8153f0e87dfa8b1f5b98b97a307a23d426e7",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5a16f62ab9284a62c4ac24e7628e0b5df68d19dd87c6f8aaffeddc6ffa713b57"
+    },
+    {
+      "file": "EBA664D235E80DBA_epoch30.pt",
+      "bytes": 161015854,
+      "sha256": "1cfee78294ae9e785473d90e018a06e719b7bd9d3bc0dc9ae89d378764bf2fa8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "c90c62573c5e1b0e1beecad955fdb019187f6486fa5eb5cadbdbaa6629aae98b"
+    },
+    {
+      "file": "EC03243FA92C57FD_last.pt",
+      "bytes": 5450649,
+      "sha256": "8826ff4ca6cb4ff415a972b3c75b3b687cd5b282a98774f335a87c61dd0e7517",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "0ae8b8bf6088c1369fd708bb2ee847511b5df16413b8612eb28e76a4cecd2584"
+    },
+    {
+      "file": "EC492308BE34DA98_epoch30.pt",
+      "bytes": 21210438,
+      "sha256": "ffb3e088cb2c32d0e0d84a226673e33afa2c4e18e5e807bde92cfaf418c24020",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "da6a59ca84630432f26dcacc2c2b9bfbf8e85de2a2c6719424a29230c9d60121"
+    },
+    {
+      "file": "EE3AD9BD89C6A603_endoscopy_multiclass_v15_recovered_candidate.pt",
+      "bytes": 5490010,
+      "sha256": "ee3ad9bd89c6a603ba10caf48505404332ce31e504595c3332bde3d5cdbf164c",
+      "role": "archived_placeholder_not_a_model",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": false,
+      "archive_only": true,
+      "format_notice": "Entirely zero-filled historical quarantine placeholder; not a loadable model and not counted as a parameter file."
+    },
+    {
+      "file": "F2D583675A7A73AD_best.pt",
+      "bytes": 5446630,
+      "sha256": "de4c31d928c05eea59a86de23b8f4a218be3e895ad7c1c1ef2e7e2894ac2eb95",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "178950087b60abd0220887d38f02fcd7b91f8507b9202ecb0eb8df8265238c45"
+    },
+    {
+      "file": "F4CD50BDE1FB861B_epoch10.pt",
+      "bytes": 161013301,
+      "sha256": "330be207fe5e46f39e9b113a75222f04ad59122ccc22ab834eecd05a9b0a80b0",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "fa371559c8f1c4efe33e8bbc8e5657159b0138945bc1ecd58fad54198074a2fe"
+    },
+    {
+      "file": "F4EE706ABC221E85_epoch20.pt",
+      "bytes": 14418028,
+      "sha256": "69b5094e21d28b396646524f75d1c904e4a230db365542d78aaad6b8cbc08165",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "8134a885faf2a2367ecbb43cc59525e983d4672375e485ad7057394988ab4804"
+    },
+    {
+      "file": "F58E27F97A137713_best.pt",
+      "bytes": 5479182,
+      "sha256": "aa0db8adff293fd36729587ec04f840825f6952a80786658d555dc57f44d936a",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "b27b85ed7f1ea5a1b08fb7f463483aa5485c9b06a513fa58f8eaa9bda14a836c"
+    },
+    {
+      "file": "F85780B0413A806E_epoch10.pt",
+      "bytes": 161013301,
+      "sha256": "e705344e4d08f4b4d7d78dec594291cf346b3988b39e8a05b64ea8cd65e52471",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "5549d4269083b4b5464ac97504685bc37170365c062c2beca31ab705d0d8120d"
+    },
+    {
+      "file": "F95DBBDF94D69C07_epoch5.pt",
+      "bytes": 161012660,
+      "sha256": "a93a1cd744e8abd1ed71606d4a0f8a077714d55f4482a577b252280efec0a631",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ce36f4fd0108469fe4709097e23c8f289d629af742ef13b41768675e213ded30"
+    },
+    {
+      "file": "FB1550C5F719C75C_best.pt",
+      "bytes": 5483657,
+      "sha256": "8f15ddf00c7bec33006a25974a5beded0ac1145dbf42279e428dda82c126514c",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "e155814f83b754a8b15577341387a4e2f859c08426045aebf338c78538a906cb"
+    },
+    {
+      "file": "FDDD92679F39D816_epoch10.pt",
+      "bytes": 161013301,
+      "sha256": "b7c5238569bfaacee1af0b17ee376ede2d68443f91d63d356c626ed8f1cfc2a8",
+      "role": "historical_checkpoint",
+      "restore_targets": [],
+      "license_note": "Project checkpoint; see MODEL_CARD.md and upstream licenses",
+      "privacy_metadata_redacted": true,
+      "non_metadata_members_sha256": "ff74534cd3d18ff0ce411f4d835fd059fa54177add697940cc77785942eab08c"
+    }
+  ],
+  "withheld_count": 2,
+  "withheld_reason": "Local image learning sample cache is excluded; it is not a trained estimator.",
+  "privacy_note": "Local user/path metadata redacted; tensor/storage bytes unchanged. Archive filenames retain their original identifiers; use the SHA-256 field for the distributed file.",
+  "parameter_file_count": 195,
+  "archive_only_placeholder_count": 3
+}

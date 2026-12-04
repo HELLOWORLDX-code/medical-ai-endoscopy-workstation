@@ -1,0 +1,58 @@
+{
+  "model_id": "replace_with_verified_depth_pose_model_id",
+  "version": "replace_with_version",
+  "validation_status": "pending",
+  "device_profiles": [
+    "replace_with_exact_validated_calibration_profile_id"
+  ],
+  "validated_calibration_profiles": {
+    "replace_with_exact_validated_calibration_profile_id": "replace_with_exact_64_character_calibration_profile_sha256"
+  },
+  "model_provenance": {
+    "source_repository_url": "https://replace-with-official-source.example/model",
+    "code_license": "replace_with_explicit_code_license",
+    "weights_license": "replace_with_explicit_weights_license",
+    "runtime_entrypoint": "replace_with_reviewed_local_runner_entrypoint",
+    "runtime_environment": {
+      "python_version": "3.10",
+      "platform": "windows",
+      "acceleration": "cpu_or_cuda"
+    }
+  },
+  "runtime_output_contract": {
+    "depth_unit": "mm",
+    "pose_conventions": ["c2w_meters_column"],
+    "minimum_depth_mm": 5.0,
+    "maximum_depth_mm": 250.0,
+    "minimum_valid_depth_ratio": 0.15,
+    "max_adjacent_median_depth_ratio": 3.0,
+    "required_per_frame": [
+      "color_rgb",
+      "depth_mm",
+      "confidence",
+      "pose_c2w",
+      "source_frame_index",
+      "source_timestamp_ms"
+    ],
+    "scope": "research_candidate_only_no_patient_mesh"
+  },
+  "model_path": "research_candidates/replace_with_local_checkpoint.bin",
+  "checkpoint_sha256": "replace_with_64_character_sha256",
+  "geometry_benchmark_report": "research_candidates/replace_with_c3vdv2_report.json",
+  "minimum_validation_case_count": 10,
+  "research_acceptance_thresholds": {
+    "max_depth_error_mm": 0.0,
+    "max_trajectory_drift": 0.0,
+    "max_point_surface_distance_mm": 0.0,
+    "max_lesion_localization_error_mm": 0.0,
+    "min_valid_reconstruction_rate": 1.0
+  },
+  "metrics": {
+    "depth_error_mm": 0.0,
+    "trajectory_drift": 0.0,
+    "point_surface_distance_mm": 0.0,
+    "lesion_localization_error_mm": 0.0,
+    "valid_reconstruction_rate": 0.0
+  },
+  "notice": "填写本清单不代表模型可用于患者。必须通过独立研究评估、设备级验证和医生复核。"
+}

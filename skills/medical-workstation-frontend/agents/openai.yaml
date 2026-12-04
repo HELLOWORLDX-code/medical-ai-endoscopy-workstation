@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medical Workstation Frontend"
+  short_description: "Design and inspect the local medical AI workstation frontend."
+  default_prompt: "Use $medical-workstation-frontend to design or review the Tauri and React medical AI workstation UI."

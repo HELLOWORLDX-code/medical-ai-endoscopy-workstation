@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.medical-ai.example/schemas/competition-case-library.schema.json",
+  "title": "医学AI肠道工作站统一比赛演示病例库",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "library_id",
+    "library_title",
+    "medical_boundary",
+    "source_registry",
+    "cases"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "library_id": {
+      "const": "competition-case-library-v1"
+    },
+    "library_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "medical_boundary": {
+      "type": "object",
+      "required": [
+        "disclaimer",
+        "demo_data_notice",
+        "spatial_notice",
+        "unknown_value"
+      ]
+    },
+    "source_registry": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 19,
+      "items": {
+        "$ref": "#/$defs/case"
+      }
+    }
+  },
+  "$defs": {
+    "case": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "display_name",
+        "media",
+        "evidence",
+        "tabs",
+        "spatial_preview",
+        "report_export",
+        "disclaimer"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "string",
+          "pattern": "^COMP-(IMG|VID)-[0-9]{3}$"
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "media": {
+          "type": "object",
+          "required": [
+            "media_type",
+            "source_media_id",
+            "file_name",
+            "relative_path",
+            "sha256",
+            "source_dataset",
+            "source_license",
+            "source_label"
+          ]
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "source_facts",
+            "derived_observations",
+            "unknown_fields",
+            "forbidden_inferences"
+          ]
+        },
+        "tabs": {
+          "type": "object",
+          "required": [
+            "ai_findings",
+            "doctor_review",
+            "case_information",
+            "report_draft"
+          ]
+        },
+        "spatial_preview": {
+          "type": "object",
+          "required": [
+            "mapping_id",
+            "mapping_type",
+            "mapping_ref",
+            "geometry_truth",
+            "metric_scale",
+            "status",
+            "notice"
+          ]
+        },
+        "report_export": {
+          "type": "object",
+          "required": [
+            "status",
+            "draft_text_path",
+            "requires_doctor_confirmation"
+          ]
+        },
+        "disclaimer": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

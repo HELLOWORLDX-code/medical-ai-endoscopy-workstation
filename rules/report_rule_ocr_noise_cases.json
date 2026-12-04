@@ -1,0 +1,97 @@
+{
+  "version": "2026-07-04",
+  "description": "脱敏合成OCR噪声报告样例，用于验证空格、全角符号、拼写差异和否定词容错。",
+  "cases": [
+    {
+      "id": "noise_hp_fullwidth_plus",
+      "title": "HP全角加号和空格",
+      "text": "检查项目 电子胃镜\n诊断意见: H P（＋） 阳 性\n建议: 消化科门诊复核",
+      "expected_scene": "hp_positive",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "noise_ca_spaced",
+      "title": "CA被OCR拆成C A",
+      "text": "检查所见: 食管中段不规则占 位 样隆起, 表面糜烂\n诊断意见: 食管占位, 考虑 C A 可 能, 已取活检\n建议: 尽快病理复核",
+      "expected_scene": "tumor_suspected",
+      "expected_risk": "高风险"
+    },
+    {
+      "id": "noise_reflux_la_d_dash",
+      "title": "LA-D被拆空格和长横线",
+      "text": "诊断意见: 反 流 性 食 管 炎 L A — D, 重 度 食 管 炎\n建议: 规范治疗并复查",
+      "expected_scene": "reflux_esophagitis_severe",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "noise_barret_missing_t",
+      "title": "Barrett少一个t",
+      "text": "检查所见: 齿状线上方柱状上皮样改变\n诊断意见: Barret 食管可能, 食管柱状上皮化生\n建议: 结合病理随访",
+      "expected_scene": "barrett",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "noise_negated_bleeding_with_spaces",
+      "title": "否定出血词中间夹空格",
+      "text": "检查所见: 胃窦散在糜 烂, 黏膜充血, 未 见 活 动 性 出 血\n诊断意见: 糜 烂 性 胃 炎\n建议: 门诊复核",
+      "expected_scene": "erosive_gastritis",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "noise_varices_spaced",
+      "title": "静脉曲张关键词被拆空格",
+      "text": "检查所见: 食管下段见 静 脉 曲 张, 局部 红 色 征 阳 性\n诊断意见: 食管胃底 静脉曲张\n建议: 结合肝病史评估",
+      "expected_scene": "varices",
+      "expected_risk": "高风险"
+    },
+    {
+      "id": "noise_precancerous_spaced",
+      "title": "癌前病理和低级别上皮内瘤变被拆空格",
+      "text": "病理提示: 胃窦黏膜慢性炎伴 低 级 别 上 皮 内 瘤 变\n诊断意见: 癌 前 病 理 改变\n建议: 内镜专科复核",
+      "expected_scene": "precancerous_pathology",
+      "expected_risk": "中高风险"
+    },
+    {
+      "id": "noise_polyp_resected_spaced",
+      "title": "息肉已钳除文字被拆空格",
+      "text": "检查所见: 胃体多发小 息 肉, 已 钳 除, 切 除 送 检\n诊断意见: 多发胃息肉已钳除\n建议: 等待病理结果",
+      "expected_scene": "polyp_resected",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "noise_ulcer_a1_spaced",
+      "title": "溃疡A1期被拆空格",
+      "text": "检查所见: 胃角见 溃 疡 A 1 期, 底覆白苔, 未 见 活 动 性 出 血\n诊断意见: 胃角溃疡A 1期\n建议: 规范抑酸治疗",
+      "expected_scene": "gastric_duodenal_ulcer",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "noise_normal_negated_tumor",
+      "title": "正常报告中否定占位和肿瘤",
+      "text": "检查所见: 食管胃十二指肠 未 见 明 显 异 常, 未 见 占 位, 未 见 肿 瘤\n诊断意见: 未见明显异常\n建议: 常规随访",
+      "expected_scene": "normal_or_mild",
+      "expected_risk": "常规复核"
+    },
+    {
+      "id": "noise_hp_fullwidth_letters",
+      "title": "HP全角字母和全角加号",
+      "text": "诊断意见: Ｈ Ｐ（＋） 阳 性\n建议: 门诊复核",
+      "expected_scene": "hp_positive",
+      "expected_risk": "低风险"
+    },
+    {
+      "id": "noise_reflux_fullwidth_letters",
+      "title": "LA-D全角字母数字",
+      "text": "诊断意见: 反流性食管炎 ＬＡ－Ｄ, 重度食管炎\n建议: 规范治疗",
+      "expected_scene": "reflux_esophagitis_severe",
+      "expected_risk": "中风险"
+    },
+    {
+      "id": "noise_post_negated_high_risk_terms",
+      "title": "后置否定高风险词",
+      "text": "检查所见: 食管胃十二指肠大致正常, 占位 未见, 肿瘤 未见, 活动性出血 未见\n诊断意见: 未见明显异常\n建议: 常规随访",
+      "expected_scene": "normal_or_mild",
+      "expected_risk": "常规复核"
+    }
+  ]
+}

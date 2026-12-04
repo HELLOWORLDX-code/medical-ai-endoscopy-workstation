@@ -1,0 +1,56 @@
+# Local clinical data and credentials
+.env
+.env.*
+!.env.example
+**/secrets.toml
+*.pem
+*.key
+*.pfx
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+runtime/
+case-media/
+task-artifacts/
+ocr_cache/
+logs/
+outputs/
+exports/
+private-audit/
+
+# Dependencies and generated output
+**/node_modules/
+**/.venv/
+**/.bootstrap/
+**/.build/
+**/.tools/
+**/__pycache__/
+**/*.pyc
+**/*.tsbuildinfo
+**/target/
+**/dist/
+**/src-tauri/resources/backend/medical-ai-local-backend/
+**/acceptance/
+
+# Weights are distributed as verified release assets
+*.pt
+*.pth
+*.onnx
+*.pdiparams
+*.safetensors
+*.ckpt
+*.joblib
+model-downloads/
+models/archive/
+release-assets/
+*.zip
+
+# Local editor/agent state
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+# Machine-local validation output is not source.
+runtime_verification.json
+downloads/

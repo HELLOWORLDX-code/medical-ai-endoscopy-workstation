@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowSyntheticDefaultImports": true,
+    "outDir": ".build/tsconfig-node"
+  },
+  "include": ["vite.config.ts", "tailwind.config.ts"]
+}

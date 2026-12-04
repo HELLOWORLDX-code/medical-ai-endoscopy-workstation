@@ -1,0 +1,195 @@
+{
+  "version": "2026-07-04",
+  "description": "脱敏合成图文融合验收样例，用于验证报告OCR、图像分类、YOLO和质量门控的综合决策。",
+  "cases": [
+    {
+      "id": "text_erosion_blocks_low_quality_image",
+      "title": "图片质量差时优先报告文字",
+      "report_text": "检查所见：胃窦散在糜烂。诊断意见：糜烂性胃炎。",
+      "image": {
+        "available": true,
+        "label_id": "low_quality",
+        "label": "质量差/非内镜图",
+        "risk_level": "无法分层",
+        "confidence": 0.88,
+        "confidence_level": "高"
+      },
+      "quality": {
+        "needs_crop": true,
+        "quality_level": "质量差"
+      },
+      "expected": {
+        "risk_level": "低风险",
+        "primary_basis": "报告OCR/手动文字",
+        "final_scene_contains": "糜烂性胃炎"
+      }
+    },
+    {
+      "id": "image_ulcer_when_no_text",
+      "title": "无报告文字时使用可用图像模型",
+      "image": {
+        "available": true,
+        "label_id": "ulcer",
+        "label": "胃/十二指肠溃疡",
+        "risk_level": "中风险",
+        "confidence": 0.84,
+        "confidence_level": "高",
+        "suggestion": "建议核对部位、大小、分期和是否活检。"
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "中风险",
+        "primary_basis": "图像模型/YOLO",
+        "concordance_status": "仅图像",
+        "final_scene_contains": "溃疡"
+      }
+    },
+    {
+      "id": "yolo_polyp_when_no_text_or_multiclass",
+      "title": "无文字无分类时使用YOLO息肉检测",
+      "image": {
+        "available": false
+      },
+      "yolo": {
+        "available": true,
+        "findings": [
+          {
+            "label": "疑似息肉",
+            "confidence": 0.79,
+            "box": [10, 20, 90, 160]
+          }
+        ]
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "中风险",
+        "primary_basis": "YOLO检测",
+        "concordance_status": "仅图像",
+        "final_scene_contains": "YOLO疑似息肉"
+      }
+    },
+    {
+      "id": "normal_text_high_risk_image_conflict",
+      "title": "报告正常但图像高风险时提示图文冲突",
+      "report_text": "检查所见：未见明显异常。诊断意见：未见明显异常。",
+      "image": {
+        "available": true,
+        "label_id": "tumor_suspected",
+        "label": "疑似肿瘤/占位",
+        "risk_level": "高风险",
+        "confidence": 0.82,
+        "confidence_level": "高"
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "图文不一致，需医生复核",
+        "primary_basis": "图文冲突复核",
+        "concordance_status": "图文不一致，需医生复核",
+        "conflict_contains": "不直接判重病"
+      }
+    },
+    {
+      "id": "high_risk_text_normal_image_keeps_report",
+      "title": "报告高风险但单张图正常时不否定报告",
+      "report_text": "检查所见：胃体占位，表面糜烂，已取活检。诊断意见：疑似肿瘤，待病理。",
+      "image": {
+        "available": true,
+        "label_id": "normal",
+        "label": "正常/未见明显异常",
+        "risk_level": "常规复核",
+        "confidence": 0.83,
+        "confidence_level": "高"
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "高风险",
+        "primary_basis": "报告OCR/手动文字",
+        "concordance_status": "图文不一致，需医生复核",
+        "conflict_contains": "单张图像否定报告"
+      }
+    },
+    {
+      "id": "text_and_image_erosion_match",
+      "title": "报告和图像都指向糜烂时提高一致性",
+      "report_text": "检查所见：胃窦散在糜烂，黏膜充血。诊断意见：糜烂性胃炎。",
+      "image": {
+        "available": true,
+        "label_id": "erosion",
+        "label": "糜烂性胃炎",
+        "risk_level": "低风险",
+        "confidence": 0.79,
+        "confidence_level": "高"
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "低风险",
+        "confidence": "高",
+        "concordance_status": "图文一致",
+        "final_scene_contains": "糜烂性胃炎"
+      }
+    },
+    {
+      "id": "low_risk_text_high_yolo_polyp_conflict",
+      "title": "报告低风险但YOLO高可信息肉时提示冲突",
+      "report_text": "检查所见：胃窦散在糜烂。诊断意见：糜烂性胃炎。",
+      "image": {
+        "available": false
+      },
+      "yolo": {
+        "available": true,
+        "findings": [
+          {
+            "label": "疑似息肉",
+            "confidence": 0.86,
+            "box": [10, 20, 90, 160]
+          }
+        ]
+      },
+      "quality": {
+        "needs_crop": false,
+        "quality_level": "可分析"
+      },
+      "expected": {
+        "risk_level": "图文不一致，需医生复核",
+        "primary_basis": "图文冲突复核",
+        "concordance_status": "图文不一致，需医生复核",
+        "conflict_contains": "报告文字未提示息肉"
+      }
+    },
+    {
+      "id": "insufficient_all_sources",
+      "title": "文字和图像都不足时明确要求补充资料",
+      "image": {
+        "available": false
+      },
+      "quality": {
+        "material_gate": {
+          "image_model_allowed": false,
+          "yolo_allowed": false,
+          "material_type": "报告单截图/纸质报告照片"
+        }
+      },
+      "expected": {
+        "risk_level": "无法分层",
+        "primary_basis": "资料质量控制",
+        "concordance_status": "资料不足",
+        "final_scene_contains": "资料不足"
+      }
+    }
+  ]
+}

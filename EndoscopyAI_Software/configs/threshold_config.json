@@ -1,0 +1,18 @@
+{
+  "read_only_reference": true,
+  "note": "以下参数与 V24 脚本保持一致。软件接入层不改写 V24 融合逻辑。",
+  "imgsz_default": 768,
+  "predict_conf": 0.05,
+  "predict_iou": 0.7,
+  "iou_fuse": 0.45,
+  "thresholds": {
+    "current_polyp_high": 0.35,
+    "current_polyp_review": 0.2,
+    "v23_polyp_high": 0.35,
+    "v23_polyp_review": 0.25,
+    "current_residue_high": 0.25,
+    "v15_residue_high": 0.25,
+    "current_residue_review": 0.12,
+    "v15_residue_review": 0.12
+  }
+}
