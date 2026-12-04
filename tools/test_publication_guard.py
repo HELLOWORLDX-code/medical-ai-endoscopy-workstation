@@ -37,6 +37,21 @@ class PublicationGuardTests(unittest.TestCase):
     def test_non_secret_placeholder_is_allowed(self):
         self.assertFalse(guard.text_issues('API_KEY_NOT_INCLUDED_CONFIGURE_YOUR_OWN'))
 
+    def test_privacy_detection_regex_is_not_a_private_path(self):
+        self.assertFalse(guard.text_issues(r'(?i)(?:/Users/|/home/)'))
+
+    def test_markdown_generic_path_is_allowed(self):
+        self.assertFalse(guard.text_issues('`C:' + '\\Users\\...`'))
+
+    def test_private_commit_email_is_blocked(self):
+        self.assertTrue(guard.commit_issues(b'author developer <developer@example.invalid> 1 +0000\n'))
+
+    def test_account_noreply_commit_is_allowed(self):
+        self.assertFalse(guard.commit_issues(b'author HELLOWORLDX-code <362689916+HELLOWORLDX-code@users.noreply.github.com> 1 +0000\n'))
+
+    def test_personal_maintainer_commit_name_is_blocked(self):
+        self.assertTrue(guard.commit_issues(b'author local-profile <362689916+HELLOWORLDX-code@users.noreply.github.com> 1 +0000\n'))
+
 
 if __name__ == '__main__':
     unittest.main()

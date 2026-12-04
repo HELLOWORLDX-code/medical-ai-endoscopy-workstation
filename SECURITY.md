@@ -10,6 +10,6 @@ Report only the affected path, commit or asset URL and information category thro
 
 Publication checks cover reachable source history, release archives, model metadata and compiled files. Source scans alone do not prove that a binary contains no private information. Rebuild release binaries with path remapping and inspect model metadata without executing constructors.
 
-Before publishing, run `python tools/test_publication_guard.py` and `python tools/check_public_export.py --history`. Use a GitHub no-reply commit email. Keep local data and credentials outside the repository.
+Before publishing, run `python tools/test_publication_guard.py` and `python tools/check_public_export.py --history`. Use a GitHub no-reply commit email and an account alias instead of a private local profile name. The history check rejects personal commit email addresses. Keep local data and credentials outside the repository.
 
 Previously downloaded copies, forks and external caches cannot be guaranteed to disappear. After a privacy-history reissue, use the clean history; do not merge or re-push a pre-cleanup clone.

@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SECRET = re.compile(r'\b(?:sk-[A-Za-z0-9_-]{16,}|gh[pousr]_[A-Za-z0-9_]{24,}|github_pat_[A-Za-z0-9_]{24,}|AIza[A-Za-z0-9_-]{30,}|AKIA[A-Z0-9]{16})\b|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----')
-PROFILE = re.compile(r'(?i)[a-z]:[\\/]+Users[\\/]+([^\\/\s\"\'<>]+)|/(?:home|Users)/([^/\s\"\'<>]+)')
+PROFILE = re.compile(r'(?i)(?:[a-z]:[\\/]+Users[\\/]+|/(?:home|Users)/)([\w.-][^\\/\s\"\'<>|?*`)]*)')
 GENERIC_USERS = {'public', 'default', 'user', 'username', 'doctor', 'runneradmin', 'runner', 'root', '...', 'redacted'}
 DENIED = {'.sqlite', '.sqlite3', '.db', '.pem', '.key', '.pfx', '.joblib', '.pt', '.pth', '.pdiparams'}
 TEXT = {'.py', '.pyw', '.json', '.ts', '.tsx', '.js', '.mjs', '.cjs', '.rs', '.md', '.ps1', '.txt', '.toml', '.yml', '.yaml', '.lock', '.html', '.css', '.svg', '.ini', '.csv', '.cmd', '.bat', '.vbs', '.nsh'}
@@ -19,8 +19,19 @@ def text_issues(text: str) -> list[str]:
     issues = []
     if SECRET.search(text):
         issues.append('potential credential; value intentionally hidden')
-    if any((match.group(1) or match.group(2)).lower() not in GENERIC_USERS for match in PROFILE.finditer(text)):
+    if any(match.group(1).lower() not in GENERIC_USERS for match in PROFILE.finditer(text)):
         issues.append('hard-coded private user profile; value intentionally hidden')
+    return issues
+
+
+def commit_issues(data: bytes) -> list[str]:
+    issues = []
+    for match in re.finditer(rb'(?m)^(?:author|committer) ([^\r\n]+) <([^<>\r\n]+)> ', data):
+        name, email = match.group(1), match.group(2).lower()
+        if not email.endswith(b'@users.noreply.github.com'):
+            issues.append('non-anonymous commit email; value intentionally hidden')
+        elif b'helloworldx-code@users.noreply.github.com' in email and name.lower() != b'helloworldx-code':
+            issues.append('maintainer commit name differs from approved account alias; value hidden')
     return issues
 
 
@@ -61,6 +72,8 @@ def main() -> None:
             oid, kind, size = header.strip().split(b' ')
             data = stream.read(int(size))
             stream.read(1)
+            if kind == b'commit':
+                errors.extend(('history/' + oid.decode()[:12], reason) for reason in commit_issues(data))
             if kind != b'blob':
                 continue
             history_blobs += 1

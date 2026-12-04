@@ -479,8 +479,8 @@
     },
     {
       "path": "SECURITY.md",
-      "bytes": 1539,
-      "sha256": "8619abb178b9ec6a1d70f8589b87b09df944350754fdde34e6138c0c93302a86"
+      "bytes": 1659,
+      "sha256": "097298a8ba0b30b13b42fb0992b55726332dd8d88db1793def81e920475522f9"
     },
     {
       "path": "START_HERE_README.txt",
@@ -1086,6 +1086,11 @@
       "path": "docs/PPSNet_候选审查_20260721.md",
       "bytes": 2356,
       "sha256": "67d0166466c27a5baf8f9e7bf7c1e8dd390032de4b0011bccb9b62bf2b2ebd48"
+    },
+    {
+      "path": "docs/PRIVACY_REVIEW.md",
+      "bytes": 2062,
+      "sha256": "92eee4a0518fb102361f933ad631459f12d18a4663bb3f7446fb11fa463f6d52"
     },
     {
       "path": "docs/PROJECT_GUIDE.md",
@@ -6109,8 +6114,8 @@
     },
     {
       "path": "tools/check_public_export.py",
-      "bytes": 3918,
-      "sha256": "c825f1398fe7f1fd280f9d29ba8c502640f953d719dda5074c07865da9cf0904"
+      "bytes": 4629,
+      "sha256": "b89e8eca413ba46f515786b19c4016c08e05a81aec2cf710a6502095e09d0217"
     },
     {
       "path": "tools/check_yolo_model_ready.py",
@@ -6234,8 +6239,8 @@
     },
     {
       "path": "tools/test_publication_guard.py",
-      "bytes": 1637,
-      "sha256": "a8b301e8b14c0be02d8a33d03f8b6b1afb6e5167311b0c4a37ea7daba14c1928"
+      "bytes": 2446,
+      "sha256": "42eefd60a072fd4f4199e200d7553efa485a0f9debe501ff2d5136e321db09cf"
     },
     {
       "path": "tools/train_multiclass_model.py",
