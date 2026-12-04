@@ -1205,7 +1205,7 @@
     {
       "path": "models/download-parts.json",
       "bytes": 58979,
-      "sha256": "2247fe5b8e4a50cbe0b4a7f228cb7080842b60bb728e0af1bc7f8bef6bb00cdd"
+      "sha256": "6b6845e2bee08b51a0da5abaff0adfb3d266412311b4ee127134d8cf1c2d7736"
     },
     {
       "path": "models/endoscopy_depth_model.manifest.template.json",

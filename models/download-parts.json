@@ -1400,8 +1400,8 @@
     },
     {
       "file": "medical-ai-workstation-windows-portable.zip",
-      "bytes": 484971263,
-      "sha256": "63ef4f7f23e893d25c7a2beb63793de41c8b6022d7880bc80c6d4d0a30a3e933",
+      "bytes": 484973576,
+      "sha256": "32ac511e20304768882c11331f8ba2ae34a709f996598312ce132cd159fa52c2",
       "parts": [
         {
           "file": "medical-ai-workstation-windows-portable.zip.part0001",
@@ -1475,8 +1475,8 @@
         },
         {
           "file": "medical-ai-workstation-windows-portable.zip.part0015",
-          "bytes": 15209215,
-          "sha256": "aac29b1f2a0242571a38b69773aa08170f7fadbf495ee329a31758da7bbd5cc1"
+          "bytes": 15211528,
+          "sha256": "fa70ab5513e9d3d33e95dd7e9b5568633d2c158892e2d7c69a51c72b21f97854"
         }
       ]
     }
